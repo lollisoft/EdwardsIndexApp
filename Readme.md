@@ -16,6 +16,8 @@ The complete client and server components are available at a little cost only or
 
 The complete iso file will be available soon.
 
+You can download the client for the hosted version here https://sourceforge.net/projects/lbdmf/files/EdwardsIndexAppIso/
+
 ---
 
 ## 📜 The Concept: Jonathan Edwards 2.0
