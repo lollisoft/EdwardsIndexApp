@@ -18,6 +18,8 @@ The complete iso file will be available soon.
 
 You can download the client for the hosted version here https://sourceforge.net/projects/lbdmf/files/EdwardsIndexAppIso/
 
+To build the code, you also need the [lbDMF-CAB-DevExpress-Generator-Compilation](https://sourceforge.net/projects/lbdmf/files/CodeGenerators/lbDMF-CAB-DevExpress-Generator-Compilation-NetFramework40-1.3.6.exe/download) and optionally configure the main xslt template
+
 ---
 
 ## 📜 The Concept: Jonathan Edwards 2.0
