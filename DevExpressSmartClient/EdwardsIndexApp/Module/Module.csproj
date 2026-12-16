@@ -82,15 +82,6 @@
       <HintPath>..\..\..\Lib\Microsoft.Practices.ObjectBuilder.dll</HintPath>
     </Reference>
 
-    <Reference Include="Microsoft.Practices.EnterpriseLibrary.Common, Version=3.1.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
-      <SpecificVersion>False</SpecificVersion>
-      <HintPath>..\..\..\Lib\Microsoft.Practices.EnterpriseLibrary.Common.dll</HintPath>
-    </Reference>
-    <Reference Include="Microsoft.Practices.EnterpriseLibrary.Security, Version=3.1.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
-      <SpecificVersion>False</SpecificVersion>
-      <HintPath>..\..\..\Lib\Microsoft.Practices.EnterpriseLibrary.Security.dll</HintPath>
-    </Reference>
-
     <Reference Include="ShellCommon">
       <HintPath>..\bin\ShellCommon.dll</HintPath>
     </Reference>

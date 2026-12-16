@@ -65,6 +65,15 @@ namespace EdwardsIndexAppCommon.XPO
 
 		// Relation definitions
 	
+	// actionid = 25	
+	//Annotation* detailForm_Annotation;
+	[Association("Theme-Annotation")]
+	public XPCollection<Annotation> Annotation { get { return GetCollection<Annotation>("Annotation"); } }
+
+		
+
+	//lbErrCodes LB_STDCALL OnActionButton_evt_Annotation_Theme(lb_I_Unknown* uk);
+	
 	
 		public override string ToString()
 		{

@@ -57,6 +57,40 @@ namespace EdwardsIndexAppModule.WorkItems.IndexMarker
 
 		// Relation definitions
 
+            DevExpress.XtraGrid.GridLevelNode gridLevelNodeBookCoordinate = new DevExpress.XtraGrid.GridLevelNode();
+
+            this.gridBookCoordinateView = new DevExpress.XtraGrid.Views.Grid.GridView();
+		
+		
+
+            this.gridColumnDetailBookCoordinateBookName = new DevExpress.XtraGrid.Columns.GridColumn();
+		
+            this.gridColumnDetailBookCoordinatePage = new DevExpress.XtraGrid.Columns.GridColumn();
+		
+            this.gridColumnDetailBookCoordinateSubject = new DevExpress.XtraGrid.Columns.GridColumn();
+		
+            this.gridColumnDetailBookCoordinateChapter = new DevExpress.XtraGrid.Columns.GridColumn();
+		
+            this.gridColumnDetailBookCoordinateVerse = new DevExpress.XtraGrid.Columns.GridColumn();
+		
+
+	//lbErrCodes LB_STDCALL OnActionButton_evt_BookCoordinate_IndexMarker(lb_I_Unknown* uk);
+	
+            DevExpress.XtraGrid.GridLevelNode gridLevelNodeAnnotation = new DevExpress.XtraGrid.GridLevelNode();
+
+            this.gridAnnotationView = new DevExpress.XtraGrid.Views.Grid.GridView();
+		
+		
+
+            this.gridColumnDetailAnnotationText = new DevExpress.XtraGrid.Columns.GridColumn();
+		
+            this.gridColumnDetailAnnotationDateCreated = new DevExpress.XtraGrid.Columns.GridColumn();
+		
+            this.riDetailAnnotationDateCreated = new DevExpress.XtraEditors.Repository.RepositoryItemDateEdit();
+			
+
+	//lbErrCodes LB_STDCALL OnActionButton_evt_Annotation_IndexMarker(lb_I_Unknown* uk);
+	
             ((System.ComponentModel.ISupportInitialize)(this.riDateCreated)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.riDateCreated.CalendarTimeProperties)).BeginInit();
 			
@@ -69,6 +103,15 @@ namespace EdwardsIndexAppModule.WorkItems.IndexMarker
 
 		// Begin Init for relation definitions
 
+
+	//lbErrCodes LB_STDCALL OnActionButton_evt_BookCoordinate_IndexMarker(lb_I_Unknown* uk);
+	
+			((System.ComponentModel.ISupportInitialize)(this.riDetailAnnotationDateCreated)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.riDetailAnnotationDateCreated.CalendarTimeProperties)).BeginInit();
+			
+
+	//lbErrCodes LB_STDCALL OnActionButton_evt_Annotation_IndexMarker(lb_I_Unknown* uk);
+	
 
 
 
@@ -92,6 +135,38 @@ namespace EdwardsIndexAppModule.WorkItems.IndexMarker
 			
 		// Relation definitions
 
+// This table = IndexMarker
+// To what = BookCoordinate
+// ThisFormularFormularID = 26
+// DetailFormularFormularID = 27
+// tablename = BookCoordinate
+// name = IndexMarker
+// fkname = AlphanumericTag
+// fktable = IndexMarker
+            gridLevelNodeBookCoordinate.LevelTemplate = this.gridBookCoordinateView;
+            gridLevelNodeBookCoordinate.RelationName = "BookCoordinate_IndexMarker";
+			this.gridBookCoordinateView.ViewCaption = "BookCoordinate";
+            this.gridIndexMarker.LevelTree.Nodes.AddRange(new DevExpress.XtraGrid.GridLevelNode[] { gridLevelNodeBookCoordinate });
+		
+
+	//lbErrCodes LB_STDCALL OnActionButton_evt_BookCoordinate_IndexMarker(lb_I_Unknown* uk);
+	
+// This table = IndexMarker
+// To what = Annotation
+// ThisFormularFormularID = 26
+// DetailFormularFormularID = 28
+// tablename = Annotation
+// name = IndexMarker
+// fkname = AlphanumericTag
+// fktable = IndexMarker
+            gridLevelNodeAnnotation.LevelTemplate = this.gridAnnotationView;
+            gridLevelNodeAnnotation.RelationName = "Annotation_IndexMarker";
+			this.gridAnnotationView.ViewCaption = "Annotation";
+            this.gridIndexMarker.LevelTree.Nodes.AddRange(new DevExpress.XtraGrid.GridLevelNode[] { gridLevelNodeAnnotation });
+		
+
+	//lbErrCodes LB_STDCALL OnActionButton_evt_Annotation_IndexMarker(lb_I_Unknown* uk);
+	
 			
 			
 			
@@ -116,6 +191,18 @@ namespace EdwardsIndexAppModule.WorkItems.IndexMarker
 
 		// Relation definitions
 
+			this.gridIndexMarker.ViewCollection.AddRange(new DevExpress.XtraGrid.Views.Base.BaseView[] {
+			                                                                                        	this.gridBookCoordinateView});
+		
+
+	//lbErrCodes LB_STDCALL OnActionButton_evt_BookCoordinate_IndexMarker(lb_I_Unknown* uk);
+	
+			this.gridIndexMarker.ViewCollection.AddRange(new DevExpress.XtraGrid.Views.Base.BaseView[] {
+			                                                                                        	this.gridAnnotationView});
+		
+
+	//lbErrCodes LB_STDCALL OnActionButton_evt_Annotation_IndexMarker(lb_I_Unknown* uk);
+	
 	
 			// 
 			// gridIndexMarkerView
@@ -128,6 +215,36 @@ this.gridIndexMarkerView.Columns.AddRange(new DevExpress.XtraGrid.Columns.GridCo
 
 		// Relation definitions
 
+            this.gridBookCoordinateView.OptionsView.NewItemRowPosition = DevExpress.XtraGrid.Views.Grid.NewItemRowPosition.Top;
+            this.gridBookCoordinateView.OptionsView.ShowAutoFilterRow = true;
+            this.gridBookCoordinateView.OptionsBehavior.AllowDeleteRows = DevExpress.Utils.DefaultBoolean.True;
+
+
+            this.gridBookCoordinateView.Columns.AddRange(new DevExpress.XtraGrid.Columns.GridColumn[] {this.gridColumnDetailBookCoordinateBookName});
+	
+            this.gridBookCoordinateView.Columns.AddRange(new DevExpress.XtraGrid.Columns.GridColumn[] {this.gridColumnDetailBookCoordinatePage});
+	
+            this.gridBookCoordinateView.Columns.AddRange(new DevExpress.XtraGrid.Columns.GridColumn[] {this.gridColumnDetailBookCoordinateSubject});
+	
+            this.gridBookCoordinateView.Columns.AddRange(new DevExpress.XtraGrid.Columns.GridColumn[] {this.gridColumnDetailBookCoordinateChapter});
+	
+            this.gridBookCoordinateView.Columns.AddRange(new DevExpress.XtraGrid.Columns.GridColumn[] {this.gridColumnDetailBookCoordinateVerse});
+	
+
+	//lbErrCodes LB_STDCALL OnActionButton_evt_BookCoordinate_IndexMarker(lb_I_Unknown* uk);
+	
+            this.gridAnnotationView.OptionsView.NewItemRowPosition = DevExpress.XtraGrid.Views.Grid.NewItemRowPosition.Top;
+            this.gridAnnotationView.OptionsView.ShowAutoFilterRow = true;
+            this.gridAnnotationView.OptionsBehavior.AllowDeleteRows = DevExpress.Utils.DefaultBoolean.True;
+
+
+            this.gridAnnotationView.Columns.AddRange(new DevExpress.XtraGrid.Columns.GridColumn[] {this.gridColumnDetailAnnotationText});
+	
+            this.gridAnnotationView.Columns.AddRange(new DevExpress.XtraGrid.Columns.GridColumn[] {this.gridColumnDetailAnnotationDateCreated});
+	
+
+	//lbErrCodes LB_STDCALL OnActionButton_evt_Annotation_IndexMarker(lb_I_Unknown* uk);
+	
             // 
             // gridColumnAlphanumericTag
             // 
@@ -168,6 +285,98 @@ this.gridIndexMarkerView.Columns.AddRange(new DevExpress.XtraGrid.Columns.GridCo
 		// Relation settings for detail grid columns
 
 	
+            // 
+            // gridColumnDetailBookCoordinateBookName
+            // 
+            this.gridColumnDetailBookCoordinateBookName.Caption = "BookName";
+            this.gridColumnDetailBookCoordinateBookName.Name = "gridColumnDetailBookCoordinateBookName";
+            this.gridColumnDetailBookCoordinateBookName.FieldName = "_BookName";
+            this.gridColumnDetailBookCoordinateBookName.Visible = true;
+            //this.gridColumnDetailBookCoordinateBookName.VisibleIndex = 0;
+
+			
+            // 
+            // gridColumnDetailBookCoordinatePage
+            // 
+            this.gridColumnDetailBookCoordinatePage.Caption = "Page";
+            this.gridColumnDetailBookCoordinatePage.Name = "gridColumnDetailBookCoordinatePage";
+            this.gridColumnDetailBookCoordinatePage.FieldName = "_Page";
+            this.gridColumnDetailBookCoordinatePage.Visible = true;
+            //this.gridColumnDetailBookCoordinatePage.VisibleIndex = 1;
+
+			
+            // 
+            // gridColumnDetailBookCoordinateSubject
+            // 
+            this.gridColumnDetailBookCoordinateSubject.Caption = "Subject";
+            this.gridColumnDetailBookCoordinateSubject.Name = "gridColumnDetailBookCoordinateSubject";
+            this.gridColumnDetailBookCoordinateSubject.FieldName = "_Subject";
+            this.gridColumnDetailBookCoordinateSubject.Visible = true;
+            //this.gridColumnDetailBookCoordinateSubject.VisibleIndex = 2;
+
+			
+            // 
+            // gridColumnDetailBookCoordinateChapter
+            // 
+            this.gridColumnDetailBookCoordinateChapter.Caption = "Chapter";
+            this.gridColumnDetailBookCoordinateChapter.Name = "gridColumnDetailBookCoordinateChapter";
+            this.gridColumnDetailBookCoordinateChapter.FieldName = "_Chapter";
+            this.gridColumnDetailBookCoordinateChapter.Visible = true;
+            //this.gridColumnDetailBookCoordinateChapter.VisibleIndex = 3;
+
+			
+            // 
+            // gridColumnDetailBookCoordinateVerse
+            // 
+            this.gridColumnDetailBookCoordinateVerse.Caption = "Verse";
+            this.gridColumnDetailBookCoordinateVerse.Name = "gridColumnDetailBookCoordinateVerse";
+            this.gridColumnDetailBookCoordinateVerse.FieldName = "_Verse";
+            this.gridColumnDetailBookCoordinateVerse.Visible = true;
+            //this.gridColumnDetailBookCoordinateVerse.VisibleIndex = 4;
+
+			
+
+	//lbErrCodes LB_STDCALL OnActionButton_evt_BookCoordinate_IndexMarker(lb_I_Unknown* uk);
+	
+            // 
+            // gridColumnDetailAnnotationText
+            // 
+            this.gridColumnDetailAnnotationText.Caption = "Text";
+            this.gridColumnDetailAnnotationText.Name = "gridColumnDetailAnnotationText";
+            this.gridColumnDetailAnnotationText.FieldName = "_Text";
+            this.gridColumnDetailAnnotationText.Visible = true;
+            //this.gridColumnDetailAnnotationText.VisibleIndex = 0;
+
+			
+            // 
+            // gridColumnDetailAnnotationDateCreated
+            // 
+            this.gridColumnDetailAnnotationDateCreated.Caption = "DateCreated";
+            this.gridColumnDetailAnnotationDateCreated.Name = "gridColumnDetailAnnotationDateCreated";
+            this.gridColumnDetailAnnotationDateCreated.FieldName = "_DateCreated";
+            this.gridColumnDetailAnnotationDateCreated.Visible = true;
+            //this.gridColumnDetailAnnotationDateCreated.VisibleIndex = 1;
+
+			
+            this.gridColumnDetailAnnotationDateCreated.ColumnEdit = this.riDetailAnnotationDateCreated;
+            this.gridColumnDetailAnnotationDateCreated.DisplayFormat.FormatString = "G";
+            this.gridColumnDetailAnnotationDateCreated.DisplayFormat.FormatType = DevExpress.Utils.FormatType.DateTime;
+
+			// 
+            // riDetailAnnotationDateCreated
+            // 
+            this.riDetailAnnotationDateCreated.AutoHeight = false;
+            this.riDetailAnnotationDateCreated.Buttons.AddRange(new DevExpress.XtraEditors.Controls.EditorButton[] {
+            new DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo)});
+            this.riDetailAnnotationDateCreated.CalendarTimeEditing = DevExpress.Utils.DefaultBoolean.True;
+            this.riDetailAnnotationDateCreated.CalendarTimeProperties.Buttons.AddRange(new DevExpress.XtraEditors.Controls.EditorButton[] {
+            new DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo)});
+            this.riDetailAnnotationDateCreated.FirstDayOfWeek = System.DayOfWeek.Monday;
+            this.riDetailAnnotationDateCreated.Name = "riDetailAnnotationDateCreated";
+			
+
+	//lbErrCodes LB_STDCALL OnActionButton_evt_Annotation_IndexMarker(lb_I_Unknown* uk);
+	
 
 			
 			this.gridIndexMarkerView.GridControl = this.gridIndexMarker;
@@ -202,6 +411,15 @@ this.gridIndexMarkerView.Columns.AddRange(new DevExpress.XtraGrid.Columns.GridCo
 		// End Init for relation definitions
 
 
+	//lbErrCodes LB_STDCALL OnActionButton_evt_BookCoordinate_IndexMarker(lb_I_Unknown* uk);
+	
+            ((System.ComponentModel.ISupportInitialize)(this.riDetailAnnotationDateCreated.CalendarTimeProperties)).EndInit();
+			((System.ComponentModel.ISupportInitialize)(this.riDetailAnnotationDateCreated)).EndInit();
+			
+
+	//lbErrCodes LB_STDCALL OnActionButton_evt_Annotation_IndexMarker(lb_I_Unknown* uk);
+	
+
 
 
 
@@ -220,6 +438,35 @@ this.gridIndexMarkerView.Columns.AddRange(new DevExpress.XtraGrid.Columns.GridCo
 
 		// Relation definitions for detail grid and columns
 
+	
+		private DevExpress.XtraGrid.Views.Grid.GridView gridBookCoordinateView;
+
+
+        private DevExpress.XtraGrid.Columns.GridColumn gridColumnDetailBookCoordinateBookName;
+			
+        private DevExpress.XtraGrid.Columns.GridColumn gridColumnDetailBookCoordinatePage;
+			
+        private DevExpress.XtraGrid.Columns.GridColumn gridColumnDetailBookCoordinateSubject;
+			
+        private DevExpress.XtraGrid.Columns.GridColumn gridColumnDetailBookCoordinateChapter;
+			
+        private DevExpress.XtraGrid.Columns.GridColumn gridColumnDetailBookCoordinateVerse;
+			
+
+	//lbErrCodes LB_STDCALL OnActionButton_evt_BookCoordinate_IndexMarker(lb_I_Unknown* uk);
+	
+		private DevExpress.XtraGrid.Views.Grid.GridView gridAnnotationView;
+
+
+        private DevExpress.XtraGrid.Columns.GridColumn gridColumnDetailAnnotationText;
+			
+        private DevExpress.XtraGrid.Columns.GridColumn gridColumnDetailAnnotationDateCreated;
+			
+            // Phonenumber format
+        private DevExpress.XtraEditors.Repository.RepositoryItemDateEdit riDetailAnnotationDateCreated;
+			
+
+	//lbErrCodes LB_STDCALL OnActionButton_evt_Annotation_IndexMarker(lb_I_Unknown* uk);
 	
         private DevExpress.XtraGrid.Columns.GridColumn gridColumnAlphanumericTag;
 			

@@ -56,6 +56,21 @@ namespace EdwardsIndexAppModule.WorkItems.Theme
 
 		// Relation definitions
 
+            DevExpress.XtraGrid.GridLevelNode gridLevelNodeAnnotation = new DevExpress.XtraGrid.GridLevelNode();
+
+            this.gridAnnotationView = new DevExpress.XtraGrid.Views.Grid.GridView();
+		
+		
+
+            this.gridColumnDetailAnnotationText = new DevExpress.XtraGrid.Columns.GridColumn();
+		
+            this.gridColumnDetailAnnotationDateCreated = new DevExpress.XtraGrid.Columns.GridColumn();
+		
+            this.riDetailAnnotationDateCreated = new DevExpress.XtraEditors.Repository.RepositoryItemDateEdit();
+			
+
+	//lbErrCodes LB_STDCALL OnActionButton_evt_Annotation_Theme(lb_I_Unknown* uk);
+	
 
 
 
@@ -65,6 +80,12 @@ namespace EdwardsIndexAppModule.WorkItems.Theme
 
 		// Begin Init for relation definitions
 
+			((System.ComponentModel.ISupportInitialize)(this.riDetailAnnotationDateCreated)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.riDetailAnnotationDateCreated.CalendarTimeProperties)).BeginInit();
+			
+
+	//lbErrCodes LB_STDCALL OnActionButton_evt_Annotation_Theme(lb_I_Unknown* uk);
+	
 
 
 
@@ -88,6 +109,22 @@ namespace EdwardsIndexAppModule.WorkItems.Theme
 			
 		// Relation definitions
 
+// This table = Theme
+// To what = Annotation
+// ThisFormularFormularID = 29
+// DetailFormularFormularID = 28
+// tablename = Annotation
+// name = Theme
+// fkname = Name
+// fktable = Theme
+            gridLevelNodeAnnotation.LevelTemplate = this.gridAnnotationView;
+            gridLevelNodeAnnotation.RelationName = "Annotation_Theme";
+			this.gridAnnotationView.ViewCaption = "Annotation";
+            this.gridTheme.LevelTree.Nodes.AddRange(new DevExpress.XtraGrid.GridLevelNode[] { gridLevelNodeAnnotation });
+		
+
+	//lbErrCodes LB_STDCALL OnActionButton_evt_Annotation_Theme(lb_I_Unknown* uk);
+	
 			
 			
 			
@@ -110,6 +147,12 @@ namespace EdwardsIndexAppModule.WorkItems.Theme
 
 		// Relation definitions
 
+			this.gridTheme.ViewCollection.AddRange(new DevExpress.XtraGrid.Views.Base.BaseView[] {
+			                                                                                        	this.gridAnnotationView});
+		
+
+	//lbErrCodes LB_STDCALL OnActionButton_evt_Annotation_Theme(lb_I_Unknown* uk);
+	
 	
 			// 
 			// gridThemeView
@@ -122,6 +165,18 @@ this.gridThemeView.Columns.AddRange(new DevExpress.XtraGrid.Columns.GridColumn[]
 
 		// Relation definitions
 
+            this.gridAnnotationView.OptionsView.NewItemRowPosition = DevExpress.XtraGrid.Views.Grid.NewItemRowPosition.Top;
+            this.gridAnnotationView.OptionsView.ShowAutoFilterRow = true;
+            this.gridAnnotationView.OptionsBehavior.AllowDeleteRows = DevExpress.Utils.DefaultBoolean.True;
+
+
+            this.gridAnnotationView.Columns.AddRange(new DevExpress.XtraGrid.Columns.GridColumn[] {this.gridColumnDetailAnnotationText});
+	
+            this.gridAnnotationView.Columns.AddRange(new DevExpress.XtraGrid.Columns.GridColumn[] {this.gridColumnDetailAnnotationDateCreated});
+	
+
+	//lbErrCodes LB_STDCALL OnActionButton_evt_Annotation_Theme(lb_I_Unknown* uk);
+	
             // 
             // gridColumnName
             // 
@@ -143,6 +198,45 @@ this.gridThemeView.Columns.AddRange(new DevExpress.XtraGrid.Columns.GridColumn[]
 
 		// Relation settings for detail grid columns
 
+	
+            // 
+            // gridColumnDetailAnnotationText
+            // 
+            this.gridColumnDetailAnnotationText.Caption = "Text";
+            this.gridColumnDetailAnnotationText.Name = "gridColumnDetailAnnotationText";
+            this.gridColumnDetailAnnotationText.FieldName = "_Text";
+            this.gridColumnDetailAnnotationText.Visible = true;
+            //this.gridColumnDetailAnnotationText.VisibleIndex = 0;
+
+			
+            // 
+            // gridColumnDetailAnnotationDateCreated
+            // 
+            this.gridColumnDetailAnnotationDateCreated.Caption = "DateCreated";
+            this.gridColumnDetailAnnotationDateCreated.Name = "gridColumnDetailAnnotationDateCreated";
+            this.gridColumnDetailAnnotationDateCreated.FieldName = "_DateCreated";
+            this.gridColumnDetailAnnotationDateCreated.Visible = true;
+            //this.gridColumnDetailAnnotationDateCreated.VisibleIndex = 1;
+
+			
+            this.gridColumnDetailAnnotationDateCreated.ColumnEdit = this.riDetailAnnotationDateCreated;
+            this.gridColumnDetailAnnotationDateCreated.DisplayFormat.FormatString = "G";
+            this.gridColumnDetailAnnotationDateCreated.DisplayFormat.FormatType = DevExpress.Utils.FormatType.DateTime;
+
+			// 
+            // riDetailAnnotationDateCreated
+            // 
+            this.riDetailAnnotationDateCreated.AutoHeight = false;
+            this.riDetailAnnotationDateCreated.Buttons.AddRange(new DevExpress.XtraEditors.Controls.EditorButton[] {
+            new DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo)});
+            this.riDetailAnnotationDateCreated.CalendarTimeEditing = DevExpress.Utils.DefaultBoolean.True;
+            this.riDetailAnnotationDateCreated.CalendarTimeProperties.Buttons.AddRange(new DevExpress.XtraEditors.Controls.EditorButton[] {
+            new DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo)});
+            this.riDetailAnnotationDateCreated.FirstDayOfWeek = System.DayOfWeek.Monday;
+            this.riDetailAnnotationDateCreated.Name = "riDetailAnnotationDateCreated";
+			
+
+	//lbErrCodes LB_STDCALL OnActionButton_evt_Annotation_Theme(lb_I_Unknown* uk);
 	
 
 			
@@ -174,6 +268,12 @@ this.gridThemeView.Columns.AddRange(new DevExpress.XtraGrid.Columns.GridColumn[]
 
 		// End Init for relation definitions
 
+            ((System.ComponentModel.ISupportInitialize)(this.riDetailAnnotationDateCreated.CalendarTimeProperties)).EndInit();
+			((System.ComponentModel.ISupportInitialize)(this.riDetailAnnotationDateCreated)).EndInit();
+			
+
+	//lbErrCodes LB_STDCALL OnActionButton_evt_Annotation_Theme(lb_I_Unknown* uk);
+	
 
 
 
@@ -193,6 +293,19 @@ this.gridThemeView.Columns.AddRange(new DevExpress.XtraGrid.Columns.GridColumn[]
 
 		// Relation definitions for detail grid and columns
 
+	
+		private DevExpress.XtraGrid.Views.Grid.GridView gridAnnotationView;
+
+
+        private DevExpress.XtraGrid.Columns.GridColumn gridColumnDetailAnnotationText;
+			
+        private DevExpress.XtraGrid.Columns.GridColumn gridColumnDetailAnnotationDateCreated;
+			
+            // Phonenumber format
+        private DevExpress.XtraEditors.Repository.RepositoryItemDateEdit riDetailAnnotationDateCreated;
+			
+
+	//lbErrCodes LB_STDCALL OnActionButton_evt_Annotation_Theme(lb_I_Unknown* uk);
 	
         private DevExpress.XtraGrid.Columns.GridColumn gridColumnName;
 			

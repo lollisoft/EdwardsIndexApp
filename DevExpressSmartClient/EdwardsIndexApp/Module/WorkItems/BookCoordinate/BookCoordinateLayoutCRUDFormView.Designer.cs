@@ -322,7 +322,7 @@ namespace EdwardsIndexAppModule.WorkItems.BookCoordinate
             this.gridLookUpEditIndexMarker.Properties.Buttons.AddRange(new DevExpress.XtraEditors.Controls.EditorButton[] {
             new DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo)});
             this.gridLookUpEditIndexMarker.Properties.DataSource = this.IndexMarkerBookCoordinateBindingSource;
-            this.gridLookUpEditIndexMarker.Properties.DisplayMember = "_ID";
+            this.gridLookUpEditIndexMarker.Properties.DisplayMember = "_AlphanumericTag";
             this.gridLookUpEditIndexMarker.Properties.ValueMember = "This";
             this.gridLookUpEditIndexMarker.Properties.BestFitMode = DevExpress.XtraEditors.Controls.BestFitMode.BestFitResizePopup;
             this.gridLookUpEditIndexMarker.Properties.View = this.gridLookUpEditViewIndexMarker;

@@ -65,6 +65,24 @@ namespace EdwardsIndexAppCommon.XPO
 
 		// Relation definitions
 	
+	// actionid = 23	
+	//BookCoordinate* detailForm_BookCoordinate;
+	[Association("IndexMarker-BookCoordinate")]
+	public XPCollection<BookCoordinate> BookCoordinate { get { return GetCollection<BookCoordinate>("BookCoordinate"); } }
+
+		
+
+	//lbErrCodes LB_STDCALL OnActionButton_evt_BookCoordinate_IndexMarker(lb_I_Unknown* uk);
+	
+	// actionid = 24	
+	//Annotation* detailForm_Annotation;
+	[Association("IndexMarker-Annotation")]
+	public XPCollection<Annotation> Annotation { get { return GetCollection<Annotation>("Annotation"); } }
+
+		
+
+	//lbErrCodes LB_STDCALL OnActionButton_evt_Annotation_IndexMarker(lb_I_Unknown* uk);
+	
 	
 		public override string ToString()
 		{

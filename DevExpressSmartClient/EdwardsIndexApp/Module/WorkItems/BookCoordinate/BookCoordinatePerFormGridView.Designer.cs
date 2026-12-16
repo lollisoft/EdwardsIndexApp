@@ -240,6 +240,8 @@ this.gridBookCoordinateView.Columns.AddRange(new DevExpress.XtraGrid.Columns.Gri
 
             this.gridColumnIndexMarker.Name = "gridColumnIndexMarker";
 
+            this.gridColumnIndexMarker.FieldName = "IndexMarker!";
+
             this.gridColumnIndexMarker.Visible = true;
             //this.gridColumnIndexMarker.VisibleIndex = 5;
 
@@ -252,9 +254,9 @@ this.gridBookCoordinateView.Columns.AddRange(new DevExpress.XtraGrid.Columns.Gri
             this.repositotyItemLookupEditIndexMarker.Buttons.AddRange(new DevExpress.XtraEditors.Controls.EditorButton[] {
             new DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo)});
             this.repositotyItemLookupEditIndexMarker.Columns.AddRange(new DevExpress.XtraEditors.Controls.LookUpColumnInfo[] {
-            new DevExpress.XtraEditors.Controls.LookUpColumnInfo("_ID")});
+            new DevExpress.XtraEditors.Controls.LookUpColumnInfo("_AlphanumericTag")});
             //this.repositotyItemLookupEditIndexMarker.DataSource = this.IndexMarkerBindingSource;
-            this.repositotyItemLookupEditIndexMarker.DisplayMember = "_ID";
+            this.repositotyItemLookupEditIndexMarker.DisplayMember = "_AlphanumericTag";
             this.repositotyItemLookupEditIndexMarker.Name = "repositotyItemLookupEditIndexMarker";
             this.repositotyItemLookupEditIndexMarker.ValueMember = "This";
 */
@@ -268,7 +270,7 @@ this.gridBookCoordinateView.Columns.AddRange(new DevExpress.XtraGrid.Columns.Gri
             new DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo)});
             this.repositoryItemSearchLookUpEditIndexMarker.Name = "repositoryItemSearchLookUpEditIndexMarker";
             this.repositoryItemSearchLookUpEditIndexMarker.View = this.repositoryItemSearchLookUpEditIndexMarkerView;
-            this.repositoryItemSearchLookUpEditIndexMarker.DisplayMember = "_ID";
+            this.repositoryItemSearchLookUpEditIndexMarker.DisplayMember = "_AlphanumericTag";
             this.repositoryItemSearchLookUpEditIndexMarker.ValueMember = "This";
             this.repositoryItemSearchLookUpEditIndexMarker.BestFitMode = DevExpress.XtraEditors.Controls.BestFitMode.BestFitResizePopup;
 

@@ -117,6 +117,12 @@ namespace EdwardsIndexAppModule.WorkItems.IndexMarker
 			gridIndexMarkerView.MouseDown += grid_MouseDown;
 			
 
+
+	//lbErrCodes LB_STDCALL OnActionButton_evt_BookCoordinate_IndexMarker(lb_I_Unknown* uk);
+	
+
+	//lbErrCodes LB_STDCALL OnActionButton_evt_Annotation_IndexMarker(lb_I_Unknown* uk);
+	
 			
 		}
 

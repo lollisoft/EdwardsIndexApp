@@ -270,6 +270,8 @@ this.gridAnnotationView.Columns.AddRange(new DevExpress.XtraGrid.Columns.GridCol
 
             this.gridColumnIndexMarker.Name = "gridColumnIndexMarker";
 
+            this.gridColumnIndexMarker.FieldName = "IndexMarker!";
+
             this.gridColumnIndexMarker.Visible = true;
             //this.gridColumnIndexMarker.VisibleIndex = 2;
 
@@ -282,9 +284,9 @@ this.gridAnnotationView.Columns.AddRange(new DevExpress.XtraGrid.Columns.GridCol
             this.repositotyItemLookupEditIndexMarker.Buttons.AddRange(new DevExpress.XtraEditors.Controls.EditorButton[] {
             new DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo)});
             this.repositotyItemLookupEditIndexMarker.Columns.AddRange(new DevExpress.XtraEditors.Controls.LookUpColumnInfo[] {
-            new DevExpress.XtraEditors.Controls.LookUpColumnInfo("_ID")});
+            new DevExpress.XtraEditors.Controls.LookUpColumnInfo("_AlphanumericTag")});
             //this.repositotyItemLookupEditIndexMarker.DataSource = this.IndexMarkerBindingSource;
-            this.repositotyItemLookupEditIndexMarker.DisplayMember = "_ID";
+            this.repositotyItemLookupEditIndexMarker.DisplayMember = "_AlphanumericTag";
             this.repositotyItemLookupEditIndexMarker.Name = "repositotyItemLookupEditIndexMarker";
             this.repositotyItemLookupEditIndexMarker.ValueMember = "This";
 */
@@ -298,7 +300,7 @@ this.gridAnnotationView.Columns.AddRange(new DevExpress.XtraGrid.Columns.GridCol
             new DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo)});
             this.repositoryItemSearchLookUpEditIndexMarker.Name = "repositoryItemSearchLookUpEditIndexMarker";
             this.repositoryItemSearchLookUpEditIndexMarker.View = this.repositoryItemSearchLookUpEditIndexMarkerView;
-            this.repositoryItemSearchLookUpEditIndexMarker.DisplayMember = "_ID";
+            this.repositoryItemSearchLookUpEditIndexMarker.DisplayMember = "_AlphanumericTag";
             this.repositoryItemSearchLookUpEditIndexMarker.ValueMember = "This";
             this.repositoryItemSearchLookUpEditIndexMarker.BestFitMode = DevExpress.XtraEditors.Controls.BestFitMode.BestFitResizePopup;
 
@@ -349,6 +351,8 @@ this.gridAnnotationView.Columns.AddRange(new DevExpress.XtraGrid.Columns.GridCol
 
             this.gridColumnTheme.Name = "gridColumnTheme";
 
+            this.gridColumnTheme.FieldName = "Theme!";
+
             this.gridColumnTheme.Visible = true;
             //this.gridColumnTheme.VisibleIndex = 3;
 
@@ -361,9 +365,9 @@ this.gridAnnotationView.Columns.AddRange(new DevExpress.XtraGrid.Columns.GridCol
             this.repositotyItemLookupEditTheme.Buttons.AddRange(new DevExpress.XtraEditors.Controls.EditorButton[] {
             new DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo)});
             this.repositotyItemLookupEditTheme.Columns.AddRange(new DevExpress.XtraEditors.Controls.LookUpColumnInfo[] {
-            new DevExpress.XtraEditors.Controls.LookUpColumnInfo("_ID")});
+            new DevExpress.XtraEditors.Controls.LookUpColumnInfo("_Name")});
             //this.repositotyItemLookupEditTheme.DataSource = this.ThemeBindingSource;
-            this.repositotyItemLookupEditTheme.DisplayMember = "_ID";
+            this.repositotyItemLookupEditTheme.DisplayMember = "_Name";
             this.repositotyItemLookupEditTheme.Name = "repositotyItemLookupEditTheme";
             this.repositotyItemLookupEditTheme.ValueMember = "This";
 */
@@ -377,7 +381,7 @@ this.gridAnnotationView.Columns.AddRange(new DevExpress.XtraGrid.Columns.GridCol
             new DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo)});
             this.repositoryItemSearchLookUpEditTheme.Name = "repositoryItemSearchLookUpEditTheme";
             this.repositoryItemSearchLookUpEditTheme.View = this.repositoryItemSearchLookUpEditThemeView;
-            this.repositoryItemSearchLookUpEditTheme.DisplayMember = "_ID";
+            this.repositoryItemSearchLookUpEditTheme.DisplayMember = "_Name";
             this.repositoryItemSearchLookUpEditTheme.ValueMember = "This";
             this.repositoryItemSearchLookUpEditTheme.BestFitMode = DevExpress.XtraEditors.Controls.BestFitMode.BestFitResizePopup;
 

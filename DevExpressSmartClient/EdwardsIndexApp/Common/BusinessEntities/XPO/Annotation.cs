@@ -77,6 +77,24 @@ namespace EdwardsIndexAppCommon.XPO
 
 		// Relation definitions
 	
+	//bool LB_STDCALL updateFromMaster_IndexMarker(wxString column, wxString& value);
+	private IndexMarker _IndexMarker;
+	[Association("IndexMarker-Annotation")]
+	public IndexMarker IndexMarker {
+      get { return _IndexMarker; }
+      set { SetPropertyValue("IndexMarker", ref _IndexMarker, value); }
+    }
+
+	
+	//bool LB_STDCALL updateFromMaster_Theme(wxString column, wxString& value);
+	private Theme _Theme;
+	[Association("Theme-Annotation")]
+	public Theme Theme {
+      get { return _Theme; }
+      set { SetPropertyValue("Theme", ref _Theme, value); }
+    }
+
+	
 	
 		public override string ToString()
 		{

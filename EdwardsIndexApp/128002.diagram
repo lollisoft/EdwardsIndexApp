@@ -2,32 +2,32 @@ format 224
 
 classcanvas 128002 class_ref 128002 // IndexMarker
   classdiagramsettings member_max_width 0 end
-  xyz 66.6125 32.5222 2000
+  xyz 7.6125 24.5222 2000
 end
 classcanvas 128130 class_ref 128130 // BookCoordinate
   classdiagramsettings member_max_width 0 end
-  xyz 363.565 11.5664 2000
+  xyz 304.565 3.5664 2000
 end
 classcanvas 128258 class_ref 128258 // Annotation
   classdiagramsettings member_max_width 0 end
-  xyz 77.8038 243.843 2000
+  xyz 18.8038 235.843 2000
 end
 classcanvas 128386 class_ref 128386 // Theme
   classdiagramsettings member_max_width 0 end
-  xyz 385.477 243.843 2000
+  xyz 326.477 235.843 2000
 end
-relationcanvas 128514 relation_ref 134530 // <aggregation>
-  from ref 128002 z 2001 to ref 128130
+relationcanvas 128514 relation_ref 134530 // AlphanumericTag
+  from ref 128002 z 2001 label "AlphanumericTag" italic max_width 255 xyz 163 45 2001 stereotype "<<masterdetail_action>>" xyz 145 57 3000 to ref 128130
   no_role_a no_role_b
   no_multiplicity_a no_multiplicity_b
 end
-relationcanvas 128642 relation_ref 141058 // <aggregation>
-  from ref 128002 z 2001 to ref 128258
+relationcanvas 128642 relation_ref 141058 // AlphanumericTag
+  from ref 128002 z 2001 label "AlphanumericTag" italic max_width 255 xyz 15 149 3000 stereotype "<<masterdetail_action>>" xyz -4 161 3000 to ref 128258
   no_role_a no_role_b
   no_multiplicity_a no_multiplicity_b
 end
-relationcanvas 128770 relation_ref 141186 // <aggregation>
-  from ref 128386 z 2001 to ref 128258
+relationcanvas 128770 relation_ref 141186 // Name
+  from ref 128386 z 2001 label "Name" italic max_width 255 xyz 195 255 3000 stereotype "<<masterdetail_action>>" xyz 150 267 3000 to ref 128258
   no_role_a no_role_b
   no_multiplicity_a no_multiplicity_b
 end

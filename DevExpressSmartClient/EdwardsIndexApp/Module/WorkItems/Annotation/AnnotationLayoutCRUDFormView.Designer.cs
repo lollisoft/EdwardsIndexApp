@@ -267,7 +267,7 @@ namespace EdwardsIndexAppModule.WorkItems.Annotation
             this.gridLookUpEditIndexMarker.Properties.Buttons.AddRange(new DevExpress.XtraEditors.Controls.EditorButton[] {
             new DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo)});
             this.gridLookUpEditIndexMarker.Properties.DataSource = this.IndexMarkerAnnotationBindingSource;
-            this.gridLookUpEditIndexMarker.Properties.DisplayMember = "_ID";
+            this.gridLookUpEditIndexMarker.Properties.DisplayMember = "_AlphanumericTag";
             this.gridLookUpEditIndexMarker.Properties.ValueMember = "This";
             this.gridLookUpEditIndexMarker.Properties.BestFitMode = DevExpress.XtraEditors.Controls.BestFitMode.BestFitResizePopup;
             this.gridLookUpEditIndexMarker.Properties.View = this.gridLookUpEditViewIndexMarker;
@@ -322,7 +322,7 @@ namespace EdwardsIndexAppModule.WorkItems.Annotation
             this.gridLookUpEditTheme.Properties.Buttons.AddRange(new DevExpress.XtraEditors.Controls.EditorButton[] {
             new DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo)});
             this.gridLookUpEditTheme.Properties.DataSource = this.ThemeAnnotationBindingSource;
-            this.gridLookUpEditTheme.Properties.DisplayMember = "_ID";
+            this.gridLookUpEditTheme.Properties.DisplayMember = "_Name";
             this.gridLookUpEditTheme.Properties.ValueMember = "This";
             this.gridLookUpEditTheme.Properties.BestFitMode = DevExpress.XtraEditors.Controls.BestFitMode.BestFitResizePopup;
             this.gridLookUpEditTheme.Properties.View = this.gridLookUpEditViewTheme;

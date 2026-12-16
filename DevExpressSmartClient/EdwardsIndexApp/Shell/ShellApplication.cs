@@ -22,7 +22,9 @@ using Microsoft.Practices.CompositeUI;
 using Microsoft.Practices.CompositeUI.WinForms;
 using Microsoft.Practices.CompositeUI.Services;
 using System.Security.Principal;
-using EdwardsIndexAppSecurity.Authorization;
+
+//using EdwardsIndexAppSecurity.Authorization;
+
 using System.IO;
 using System.Diagnostics;
 using EdwardsIndexAppSecurity;
@@ -35,6 +37,9 @@ namespace EdwardsIndexAppShell
     public class lbDMFManagerAuthenticationService : IAuthenticationService
     {
 
+        //TODO: Check when if this is only not required on local mode
+		//usersService _usersService;
+
 
         WorkItem _rootWorkItem;
 
@@ -43,23 +48,17 @@ namespace EdwardsIndexAppShell
             _rootWorkItem = rootWorkItem;
 			
 
+            //TODO: Check if non brokered auth but client server needs this and align settings
+			//EdwardsIndexAppModule.EdwardsIndexAppModuleInit.InitDAL();
+
+			// Important after InitDAL!
+			//_usersService = new usersService();
+            //_usersService.Load();
+
         }
 
         public void Authenticate()
         {
-		
-			LoginForm loginForm = new LoginForm();
-
-			loginForm.OnValidateLogin += ValidateLogin;
-
-            loginForm.OnRequestAccount += OnRequestAccount;
-
-            loginForm.OnResetPassword += OnResetPassword;
-
-            if (loginForm.ShowDialog() != System.Windows.Forms.DialogResult.OK)
-            {
-                throw new Exception("Authentification cancelled");
-            }
 
 }
 
@@ -94,13 +93,22 @@ namespace EdwardsIndexAppShell
 		bool ValidateLogin(string user, string pass)
         {
 
-            ISecureCredentials cred = _rootWorkItem.Services.Get<ISecureCredentials>(true);
+            //TODO: Check if non brokered auth but client server needs this and align settings
+			/*
+			int count = _usersService.Count();
 
-            cred.SetCredentials(user, pass);
+            for (int i = 0; i < count; i++)
+            {
+                if (_usersService.GetByIndex(i)._userid == user && _usersService.GetByIndex(i)._passwort == pass) 
+                {
+                    return true;
+                }
+            }
 
-			Trace.TraceInformation("EdwardsIndexApp started");
-
-            return user != "";
+            return false;
+			*/
+			// Simple single user application
+			return true;
 
         }
     }

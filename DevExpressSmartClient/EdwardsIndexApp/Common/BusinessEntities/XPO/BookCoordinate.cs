@@ -89,6 +89,15 @@ namespace EdwardsIndexAppCommon.XPO
 
 		// Relation definitions
 	
+	//bool LB_STDCALL updateFromMaster_IndexMarker(wxString column, wxString& value);
+	private IndexMarker _IndexMarker;
+	[Association("IndexMarker-BookCoordinate")]
+	public IndexMarker IndexMarker {
+      get { return _IndexMarker; }
+      set { SetPropertyValue("IndexMarker", ref _IndexMarker, value); }
+    }
+
+	
 	
 		public override string ToString()
 		{

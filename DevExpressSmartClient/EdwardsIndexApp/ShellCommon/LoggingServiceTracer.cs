@@ -108,35 +108,42 @@ namespace ShellCommon
 
         public void LogMessage(LogMessageRequest request)
         {
-            using (var serviceFactory = new ChannelFactory<ILoggingService>("LoggingServiceEndpoint"))
+			try
             {
-                try
-                {
-                    SetupTokenAuthorization(serviceFactory);
+				using (var serviceFactory = new ChannelFactory<ILoggingService>("LoggingServiceEndpoint"))
+				{
+					try
+					{
+						SetupTokenAuthorization(serviceFactory);
 
-                    ILoggingService profileService = serviceFactory.CreateChannel();
+						ILoggingService profileService = serviceFactory.CreateChannel();
 
-                    var cred = workItem.Services.Get<ISecureCredentials>(true);
+						var cred = workItem.Services.Get<ISecureCredentials>(true);
 
-                    profileService.LogMessage(request);
+						profileService.LogMessage(request);
 
-                    serviceFactory.Close();
-                }
-                catch (Exception e)
-                {
-                    //TODO: Caller must validate result. Here should only be some logs.
-                    //XtraMessageBox.Show("Change password failed: " + e.Message, "Error");
-                }
-                finally
-                {
-                    // SOA with .NET & Windows Azure - ISBN 0-13-158231-3, page 817
-                    // Close may also throw, thus finally cleanup with Abort.
-                    if (serviceFactory.State != CommunicationState.Closed)
-                    {
-                        serviceFactory.Abort();
-                    }
-                }
-            }
+						serviceFactory.Close();
+					}
+					catch (Exception e)
+					{
+						//TODO: Caller must validate result. Here should only be some logs.
+						//XtraMessageBox.Show("Change password failed: " + e.Message, "Error");
+					}
+					finally
+					{
+						// SOA with .NET & Windows Azure - ISBN 0-13-158231-3, page 817
+						// Close may also throw, thus finally cleanup with Abort.
+						if (serviceFactory.State != CommunicationState.Closed)
+						{
+							serviceFactory.Abort();
+						}
+					}
+				}
+			}
+			catch
+			{
+				// Simply yet ignore
+			}
         }
 
         public void TraceMessage(string message)

@@ -23,23 +23,23 @@ using EdwardsIndexAppModule.Properties;
 using System.Drawing;
 using System.IO;
 using Microsoft.Practices.CompositeUI.Commands;
-using Microsoft.Practices.EnterpriseLibrary.Security;
+
+//using Microsoft.Practices.EnterpriseLibrary.Security;
+					
 using System.Security.Principal;
 using System.Threading;
 using System.Configuration;
 using System.ServiceModel;
 using System.ServiceModel.Channels;
 using System.ServiceModel.Security;
-
-using System.Security.Cryptography.X509Certificates;
-using EdwardsIndexAppSecurity;
-using System.Security;
-using System.Runtime.InteropServices;
-using System.ServiceModel.Description;
-using System.Collections.Generic;
-using Microsoft.Practices.CompositeUI.Services;
 					
 //TODO: Performance measurement at the right place?
+
+using EdwardsIndexAppCommon;
+using EdwardsIndexAppSecurity;
+
+using System.Security;
+using System.Runtime.InteropServices;
 					
 using ShellCommon;
 
@@ -54,7 +54,9 @@ namespace EdwardsIndexAppModule
 
 	public class EdwardsIndexAppModuleInit : ModuleInit
 	{
-        IAuthorizationProvider authorizationProvider = null;
+
+        //IAuthorizationProvider authorizationProvider = null;
+					
         IPrincipal principal = null;
 
 		protected static bool _DALInitialized = false;
@@ -65,11 +67,6 @@ namespace EdwardsIndexAppModule
 
             switch (security_mode)
             {
-
-                case "Brokered_Auth":
-                    CustomBinding bindingBA = new CustomBinding("UsernameBinding"); // Use the configuration
-                    _binding = bindingBA;
-                    break;
 					
                 case "Transport":
                     NetTcpBinding bindingT = new NetTcpBinding(SecurityMode.Transport);
@@ -200,104 +197,7 @@ namespace EdwardsIndexAppModule
 			try 
 			{
 
-                string host = ConfigurationManager.AppSettings.Get("DataStoreHost");
-                string port = ConfigurationManager.AppSettings.Get("DataStorePort");
-                string security_mode = ConfigurationManager.AppSettings.Get("DataStoreSecurityMode");
-                string X509CertificateValidationMode = ConfigurationManager.AppSettings.Get("X509CertificateValidationMode");
-                string LocalMachine_My_BySubject_ClientCertificate = ConfigurationManager.AppSettings.Get("LocalMachine_My_BySubject_ClientCertificate");
-                string LocalMachine_My_BySubject_ServerCertificate = ConfigurationManager.AppSettings.Get("LocalMachine_My_BySubject_ServerCertificate");
-                string DnsIdentity = ConfigurationManager.AppSettings.Get("DnsIdentity");
-
-                string auxPath = "net.tcp://" + host + ":" + port + "/EdwardsIndexAppService";
-
-				// Security mode tells also when to use brokered auth, if supported.
-				
-                Binding binding = CreateBinding(security_mode);
-
-                EndpointAddress addr;
-
-                if (DnsIdentity != null && DnsIdentity != "")
-                {
-                    addr = new EndpointAddress(new Uri(auxPath), EndpointIdentity.CreateDnsIdentity(DnsIdentity));
-                }
-                else
-                {
-                    addr = new EndpointAddress(new Uri(auxPath));
-                }
-
-                DevExpress.Xpo.DB.DataStoreClient dataLayer;
-
-                // Auth with STS
-                if (security_mode == "Brokered_Auth")
-                {
-                    dataLayer = new DevExpress.Xpo.DB.DataStoreClient("EdwardsIndexAppEndpoint");
-                }
-                else
-                {
-                    dataLayer = new DevExpress.Xpo.DB.DataStoreClient(binding, addr);
-                }
-
-				string password = convertToUNSecureString(pass);
-
-                InMemoryIssuedTokenCache cache = new InMemoryIssuedTokenCache();
-
-                dataLayer.ClientCredentials.ServiceCertificate.Authentication.CertificateValidationMode = SetCertificateValidationMode(X509CertificateValidationMode);
-				
-
-                // Auth with STS
-				if (security_mode == "Brokered_Auth") {
-					
-					DurableIssuedTokenClientCredentials durableCreds = new DurableIssuedTokenClientCredentials();
-                    durableCreds.IssuedTokenCache = cache;
-
-                    dataLayer.ChannelFactory.Endpoint.Behaviors.Remove<ClientCredentials>();
-                    dataLayer.ChannelFactory.Endpoint.Behaviors.Add(durableCreds);
-
-                    dataLayer.ClientCredentials.ServiceCertificate.Authentication.CertificateValidationMode = SetCertificateValidationMode(X509CertificateValidationMode);
-                    if (LocalMachine_My_BySubject_ServerCertificate != null && LocalMachine_My_BySubject_ServerCertificate != "")
-                        dataLayer.ClientCredentials.ServiceCertificate.SetDefaultCertificate(StoreLocation.LocalMachine, StoreName.My, X509FindType.FindBySubjectName, LocalMachine_My_BySubject_ServerCertificate); //"cloud.lollisoft.de");
-                    if (LocalMachine_My_BySubject_ClientCertificate != null && LocalMachine_My_BySubject_ClientCertificate != "")
-                        dataLayer.ClientCredentials.ClientCertificate.SetCertificate(StoreLocation.LocalMachine, StoreName.My, X509FindType.FindBySubjectName, LocalMachine_My_BySubject_ClientCertificate); //"cloud.lollisoft.de");
-
-					dataLayer.ChannelFactory.Credentials.UserName.UserName = user;
-					dataLayer.ChannelFactory.Credentials.UserName.Password = password;
-				}
-					
-
-				// Performance measurement
-				string measurement = ConfigurationManager.AppSettings.Get("EnablePerformanceMeasurement");
-				if (measurement != null && measurement.ToUpper() == "TRUE") dataLayer.Endpoint.Behaviors.Add(new MessagePerformanceMonitoring());
-
-                DevExpress.Xpo.SimpleDataLayer dtLayer = new DevExpress.Xpo.SimpleDataLayer(dataLayer);
-                DevExpress.Xpo.XpoDefault.DataLayer = dtLayer;
-				
-				if (security_mode == "Brokered_Auth")
-                {
-                    try
-                    {
-						// Make a server roundtrip to test login credentials are working.
-						// This enables a retry without using specific select statements.
-                        DevExpress.Xpo.UnitOfWork uow = new DevExpress.Xpo.UnitOfWork();
-
-                        uow.ExplicitBeginTransaction();
-                        uow.ExplicitRollbackTransaction();
-
-                        password = "";
-					}
-                    catch (MessageSecurityException secex)
-                    {
-                        if (secex.InnerException != null)
-                        {
-                            if (CheckTimeDiff()) 
-                            {
-                                XtraMessageBox.Show("Please check your local time. It may be not in sync with the server. This probably causes the following error:\n\n" + secex.InnerException.Message, "Error");
-                                return false;
-                            }
-                            XtraMessageBox.Show("Something went wrong while connecting to the database 'EdwardsIndexApp': " + secex.InnerException.Message, "Error");
-                            return false;
-                        }
-                    }
-                }
+                DevExpress.Xpo.XpoDefault.DataLayer = new DevExpress.Xpo.SimpleDataLayer(DataStoreFactory.CreateDataStore());
 			
 			}
 			catch (Exception e)
@@ -329,8 +229,12 @@ namespace EdwardsIndexAppModule
                 }
 
                 retry--;
-                IAuthenticationService login = workItem.Services.Get<IAuthenticationService>(true);
-                login.Authenticate();
+				
+
+                //TODO: Check if this is only needed for brokered auth or not
+				//IAuthenticationService login = workItem.Services.Get<IAuthenticationService>(true);
+                //login.Authenticate();
+					
             }
 
             if (retry == 0 && !InitDAL(cred.UserName, cred.Password))
@@ -343,7 +247,10 @@ namespace EdwardsIndexAppModule
                 AppDomain.CurrentDomain.SetThreadPrincipal(principal);
                 Thread.CurrentPrincipal = principal;
 
-                authorizationProvider = AuthorizationFactory.GetAuthorizationProvider("Custom Authorization Provider");
+
+                //TODO: Check if this is only needed for brokered auth or not
+                //authorizationProvider = AuthorizationFactory.GetAuthorizationProvider("Custom Authorization Provider");
+					
             }
             catch (Exception e)
             {
@@ -431,17 +338,9 @@ namespace EdwardsIndexAppModule
 					//ItemShortcut = new BarShortcut(Keys.Control | Keys.A)
 				};
 
-                if (authorizationProvider != null && authorizationProvider.Authorize(principal, IndexMarker)) 
-                {
-					createCommandButton(EdwardsIndexAppRibbonGroup, IndexMarker, btnIndexMarker, "", "");
-				} else 
-				{
-					// Fallback bis es geht
-					if (authorizationProvider == null) 
-					{
-						createCommandButton(EdwardsIndexAppRibbonGroup, IndexMarker, btnIndexMarker, "", "");
-					}
-				}
+
+				//TODO: Check if non brokered auth also needs auth and when
+				createCommandButton(EdwardsIndexAppRibbonGroup, IndexMarker, btnIndexMarker, "", "");
 
 
                 //BookCoordinate
@@ -455,17 +354,9 @@ namespace EdwardsIndexAppModule
 					//ItemShortcut = new BarShortcut(Keys.Control | Keys.A)
 				};
 
-                if (authorizationProvider != null && authorizationProvider.Authorize(principal, BookCoordinate)) 
-                {
-					createCommandButton(EdwardsIndexAppRibbonGroup, BookCoordinate, btnBookCoordinate, "", "");
-				} else 
-				{
-					// Fallback bis es geht
-					if (authorizationProvider == null) 
-					{
-						createCommandButton(EdwardsIndexAppRibbonGroup, BookCoordinate, btnBookCoordinate, "", "");
-					}
-				}
+
+				//TODO: Check if non brokered auth also needs auth and when
+				createCommandButton(EdwardsIndexAppRibbonGroup, BookCoordinate, btnBookCoordinate, "", "");
 
 
                 //Annotation
@@ -479,17 +370,9 @@ namespace EdwardsIndexAppModule
 					//ItemShortcut = new BarShortcut(Keys.Control | Keys.A)
 				};
 
-                if (authorizationProvider != null && authorizationProvider.Authorize(principal, Annotation)) 
-                {
-					createCommandButton(EdwardsIndexAppRibbonGroup, Annotation, btnAnnotation, "", "");
-				} else 
-				{
-					// Fallback bis es geht
-					if (authorizationProvider == null) 
-					{
-						createCommandButton(EdwardsIndexAppRibbonGroup, Annotation, btnAnnotation, "", "");
-					}
-				}
+
+				//TODO: Check if non brokered auth also needs auth and when
+				createCommandButton(EdwardsIndexAppRibbonGroup, Annotation, btnAnnotation, "", "");
 
 
                 //Theme
@@ -503,17 +386,9 @@ namespace EdwardsIndexAppModule
 					//ItemShortcut = new BarShortcut(Keys.Control | Keys.A)
 				};
 
-                if (authorizationProvider != null && authorizationProvider.Authorize(principal, Theme)) 
-                {
-					createCommandButton(EdwardsIndexAppRibbonGroup, Theme, btnTheme, "", "");
-				} else 
-				{
-					// Fallback bis es geht
-					if (authorizationProvider == null) 
-					{
-						createCommandButton(EdwardsIndexAppRibbonGroup, Theme, btnTheme, "", "");
-					}
-				}
+
+				//TODO: Check if non brokered auth also needs auth and when
+				createCommandButton(EdwardsIndexAppRibbonGroup, Theme, btnTheme, "", "");
 
 
             CreateBarButtonItem(EdwardsIndexAppRibbonCRUDGroup, "Save", Resources.CommitRow, ref editMenuItemSave, "Home", "File");
@@ -528,7 +403,10 @@ namespace EdwardsIndexAppModule
             CreateBarButtonItem(EdwardsIndexAppRibbonCRUDWindowGroup, "ViewFixedForm", Resources.ViewFixedForm, ref editMenuItemSimpleMode, "Settings", "View");
             CreateBarButtonItem(EdwardsIndexAppRibbonCRUDWindowGroup, "ViewDesignableForm", Resources.ViewDesignableForm, ref editMenuItemDesignableMode, "Settings", "View");
             CreateBarButtonItem(EdwardsIndexAppRibbonCRUDWindowGroup, "ViewGenericDataLayoutForm", Resources.ViewDesignableForm, ref editMenuItemGenericDataLayoutMode, "Settings", "View");
-            CreateBarButtonItem(EdwardsIndexAppRibbonCRUDWindowGroup, CommandNames.ChangePassword, Resources.Edit32, ref editMenuItemChangePassword, "Settings", "Usersettings");
+
+			//TODO: Check if this is only needed for broketed auth
+            //CreateBarButtonItem(EdwardsIndexAppRibbonCRUDWindowGroup, CommandNames.ChangePassword, Resources.Edit32, ref editMenuItemChangePassword, "Settings", "Usersettings");
+					
 
             CreateBarMenuItem(EdwardsIndexAppRibbonCRUDReportGroup, "Create report", Resources.ViewGrid, ref editMenuItemCreateReport, "Home", "Reports");
 
