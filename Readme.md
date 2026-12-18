@@ -68,11 +68,11 @@ And here is the running application with the new IndexMarker drop down UML model
 
 ![Running Application Architecture](Images/Running%20app.png)
 
-The Theme table:
+The Theme table showing the annotations detail table that is modeled by the masterdetail_action stereotype and named relation:
 
 ![The Theme table](Images/Theme.png)
 
-Also there are new elements available from the added model element stereotype and name for the relation. Here you see some examples:
+Here you see some other affected views showing tables and related tables or dropdown elements by the aforementioned stereotype and named relation:
 
 ![The Annotatioooon table](Images/Annotation.png)
 
