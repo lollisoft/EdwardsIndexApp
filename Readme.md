@@ -68,6 +68,10 @@ And here is the running application with the new IndexMarker drop down UML model
 
 ![Running Application Architecture](Images/Running%20app.png)
 
+The Theme table:
+
+![The Theme table](Images/Theme.png)
+
 Also there are new elements available from the added model element stereotype and name for the relation. Here you see some examples:
 
 ![The Annotatioooon table](Images/Annotation.png)
@@ -80,7 +84,9 @@ The InfoMarker table showing the related book coordinates:
 
 ![The InfoMarker table showing the related book coordinates](Images/IndexMarker_BookCoordinate.png)
 
+Interestingly is a COCOMO [calculation](https://openhub.net/p/EdwardsIndexApp/estimated_cost) that seems to be very off. Today it only tells that in an earlyer time when the COCOMO calculation model was implemented, much more time was needed to implement such an application.
 
+![COCOMO numbers](Images/CostEstimation.png)
 
 ---
 License: Open Source / TBD
