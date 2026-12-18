@@ -64,9 +64,18 @@ Here is the initial UML model I have created:
 
 ![UML Class Diagram](Images/UMLModel.png)
 
-And here is the running application:
+And here is the running application with the new IndexMarker drop down UML model element in action:
 
 ![Running Application Architecture](Images/Running%20app.png)
+
+Also there are new elements available from the added model element stereotype and name for the relation. Here you see some examples:
+
+![The Annotatioooon table](Images/Annotation.png)
+
+![The InfoMarker table showing the related annotations](Images/IndexMarker_Annotation.png)
+
+![The InfoMarker table showing the related book coordinates](Images/IndexMarker_BookCoordinate.png)
+
 
 
 ---
