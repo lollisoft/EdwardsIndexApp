@@ -60,7 +60,7 @@ This application was entirely engineered and generated using **lbdmf (Distribute
 * **Fast-Scan Input:** Keep a single field focused for instant smartphone/hardware scanning.
 
 ## The first result after setting up and getting things from tools again working
-Here is the initial UML model I have created:
+Here is the initial UML model I have created (with later made extensions regarding masterdetail_action stereotype and named relation):
 
 ![UML Class Diagram](Images/UMLModel.png)
 
