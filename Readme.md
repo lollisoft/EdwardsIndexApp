@@ -72,7 +72,11 @@ Also there are new elements available from the added model element stereotype an
 
 ![The Annotatioooon table](Images/Annotation.png)
 
+The InfoMarker table showing the related annotations:
+
 ![The InfoMarker table showing the related annotations](Images/IndexMarker_Annotation.png)
+
+The InfoMarker table showing the related book coordinates:
 
 ![The InfoMarker table showing the related book coordinates](Images/IndexMarker_BookCoordinate.png)
 
