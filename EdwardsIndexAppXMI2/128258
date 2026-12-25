@@ -1,0 +1,342 @@
+format 224
+"Edwards Index App" // DMFToUML::Edwards Index App
+  revision 1
+  modified_by 2 "Lothar"
+  // class settings
+  
+  classdiagramsettings member_max_width 0 end
+  
+  classcompositediagramsettings end
+  
+  usecasediagramsettings end
+  
+  sequencediagramsettings end
+  
+  collaborationdiagramsettings end
+  
+  objectdiagramsettings end
+  
+  objectcompositediagramsettings end
+  
+  componentdiagramsettings
+   end
+  
+  deploymentdiagramsettings
+   end
+  
+  statediagramsettings
+   end
+  
+  activitydiagramsettings
+   end
+  
+  ncouples 8
+  key "ProductVersion" value "1.0.0.0"
+  key "LoggingNamespaceName" value "Lollisoft"
+  key "DataStoreBaseAddress" value "net.tcp://cloud.lollisoft.de:49383"
+  key "LoggingStrategy" value "client"
+  key "UpgradeCode" value "E96C4AB2-1DF6-4DA3-99DD-DAB7517334B0"
+  key "StsBaseAddress" value "net.tcp://cloud.lollisoft.de:8000"
+  key "ProductCode" value "73C62F30-3C53-46DF-B892-405DB349402F"
+  key "LoggingImplementation" value "client"
+  classview 128130 "Class View"
+    
+    classdiagramsettings member_max_width 0 end
+    
+    classcompositediagramsettings end
+    
+    collaborationdiagramsettings end
+    
+    objectdiagramsettings end
+    
+    objectcompositediagramsettings end
+    
+    sequencediagramsettings end
+    
+    statediagramsettings
+     end
+    
+    
+    activitydiagramsettings
+     end
+    class 128130 "IndexMarker"
+      visibility package stereotype "form"
+      cpp_decl "${comment}${template}class ${name}${inherit} {
+${members}};
+${inlines}
+"
+      java_decl ""
+      php_decl ""
+      python_2_2 python_decl ""
+      idl_decl ""
+      explicit_switch_type ""
+      mysql_decl ""
+      
+      ncouples 2
+      key "lbDMF:toolbarimagefile" value ""
+      key "lbDMF:xmlentityname" value ""
+      attribute 128130 "AlphanumericTag"
+	protected explicit_type "string"
+	cpp_decl "    ${comment}${static}${thread_local}${mutable}${volatile}${const}${type} ${name}${value};
+"
+	java_decl ""
+	php_decl ""
+	python_decl ""
+	idl_decl ""
+	mysql_decl ""
+	MysqlColumn
+      end
+
+      classrelation 128130 // <dependency>
+	relation 128130 -_->
+	  a public
+	    cpp default "#include in source"
+	    classrelation_ref 128130 // <dependency>
+	  b parent class_ref 135298 // IndexMarker
+      end
+
+      classrelation 138498 // Annotation (Annotation)
+	relation 134146 ---> name "Annotation"
+	  stereotype "lbDMF:masterdetail_action"
+	  a role_name "Annotation" protected
+	    cpp default "    ${comment}${static}${thread_local}${mutable}${volatile}${const}${type} * ${name}${value};
+"
+	    classrelation_ref 138498 // Annotation (Annotation)
+	  b parent class_ref 128386 // Annotation
+	ncouples 1
+	key "lbDMF:masterdetail_action:sourcecolumn" value "AlphanumericTag"
+      end
+
+      classrelation 138626 // BookCoordinate (BookCoordinate)
+	relation 134274 ---> name "BookCoordinate"
+	  stereotype "lbDMF:masterdetail_action"
+	  a role_name "BookCoordinate" protected
+	    cpp default "    ${comment}${static}${thread_local}${mutable}${volatile}${const}${type} * ${name}${value};
+"
+	    classrelation_ref 138626 // BookCoordinate (BookCoordinate)
+	  b parent class_ref 128258 // BookCoordinate
+	ncouples 1
+	key "lbDMF:masterdetail_action:sourcecolumn" value "AlphanumericTag"
+      end
+    end
+
+    class 128258 "BookCoordinate"
+      visibility package stereotype "form"
+      cpp_decl "${comment}${template}class ${name}${inherit} {
+${members}};
+${inlines}
+"
+      java_decl ""
+      php_decl ""
+      python_2_2 python_decl ""
+      idl_decl ""
+      explicit_switch_type ""
+      mysql_decl ""
+      
+      ncouples 2
+      key "lbDMF:toolbarimagefile" value ""
+      key "lbDMF:xmlentityname" value ""
+      attribute 128258 "BookName"
+	protected explicit_type "string"
+	cpp_decl "    ${comment}${static}${thread_local}${mutable}${volatile}${const}${type} ${name}${value};
+"
+	java_decl ""
+	php_decl ""
+	python_decl ""
+	idl_decl ""
+	mysql_decl ""
+	MysqlColumn
+      end
+
+      attribute 128386 "Page"
+	protected explicit_type "int"
+	cpp_decl "    ${comment}${static}${thread_local}${mutable}${volatile}${const}${type} ${name}${value};
+"
+	java_decl ""
+	php_decl ""
+	python_decl ""
+	idl_decl ""
+	mysql_decl ""
+	MysqlColumn
+      end
+
+      attribute 128514 "Subject"
+	protected explicit_type "string"
+	cpp_decl "    ${comment}${static}${thread_local}${mutable}${volatile}${const}${type} ${name}${value};
+"
+	java_decl ""
+	php_decl ""
+	python_decl ""
+	idl_decl ""
+	mysql_decl ""
+	MysqlColumn
+      end
+
+      attribute 128642 "Chapter"
+	protected explicit_type "int"
+	cpp_decl "    ${comment}${static}${thread_local}${mutable}${volatile}${const}${type} ${name}${value};
+"
+	java_decl ""
+	php_decl ""
+	python_decl ""
+	idl_decl ""
+	mysql_decl ""
+	MysqlColumn
+      end
+
+      attribute 128770 "Verse"
+	protected explicit_type "int"
+	cpp_decl "    ${comment}${static}${thread_local}${mutable}${volatile}${const}${type} ${name}${value};
+"
+	java_decl ""
+	php_decl ""
+	python_decl ""
+	idl_decl ""
+	mysql_decl ""
+	MysqlColumn
+      end
+
+      attribute 128898 "IndexMarker"
+	protected explicit_type "int"
+	cpp_decl "    ${comment}${static}${thread_local}${mutable}${volatile}${const}${type} ${name}${value};
+"
+	java_decl ""
+	php_decl ""
+	python_decl ""
+	idl_decl ""
+	mysql_decl ""
+	MysqlColumn
+      end
+
+      classrelation 128258 // <dependency>
+	relation 128258 -_->
+	  a public
+	    cpp default "#include in source"
+	    classrelation_ref 128258 // <dependency>
+	  b parent class_ref 135426 // BookCoordinate
+      end
+    end
+
+    class 128386 "Annotation"
+      visibility package stereotype "form"
+      cpp_decl "${comment}${template}class ${name}${inherit} {
+${members}};
+${inlines}
+"
+      java_decl ""
+      php_decl ""
+      python_2_2 python_decl ""
+      idl_decl ""
+      explicit_switch_type ""
+      mysql_decl ""
+      
+      ncouples 2
+      key "lbDMF:toolbarimagefile" value ""
+      key "lbDMF:xmlentityname" value ""
+      attribute 129026 "Text"
+	protected explicit_type "string"
+	cpp_decl "    ${comment}${static}${thread_local}${mutable}${volatile}${const}${type} ${name}${value};
+"
+	java_decl ""
+	php_decl ""
+	python_decl ""
+	idl_decl ""
+	mysql_decl ""
+	MysqlColumn
+      end
+
+      attribute 129154 "IndexMarker"
+	protected explicit_type "int"
+	cpp_decl "    ${comment}${static}${thread_local}${mutable}${volatile}${const}${type} ${name}${value};
+"
+	java_decl ""
+	php_decl ""
+	python_decl ""
+	idl_decl ""
+	mysql_decl ""
+	MysqlColumn
+      end
+
+      attribute 129282 "Theme"
+	protected explicit_type "int"
+	cpp_decl "    ${comment}${static}${thread_local}${mutable}${volatile}${const}${type} ${name}${value};
+"
+	java_decl ""
+	php_decl ""
+	python_decl ""
+	idl_decl ""
+	mysql_decl ""
+	MysqlColumn
+      end
+
+      classrelation 128386 // <dependency>
+	relation 128386 -_->
+	  a public
+	    cpp default "#include in source"
+	    classrelation_ref 128386 // <dependency>
+	  b parent class_ref 135554 // Annotation
+      end
+    end
+
+    class 128514 "Theme"
+      visibility package stereotype "form"
+      cpp_decl "${comment}${template}class ${name}${inherit} {
+${members}};
+${inlines}
+"
+      java_decl ""
+      php_decl ""
+      python_2_2 python_decl ""
+      idl_decl ""
+      explicit_switch_type ""
+      mysql_decl ""
+      
+      ncouples 2
+      key "lbDMF:toolbarimagefile" value ""
+      key "lbDMF:xmlentityname" value ""
+      attribute 129410 "Name"
+	protected explicit_type "string"
+	cpp_decl "    ${comment}${static}${thread_local}${mutable}${volatile}${const}${type} ${name}${value};
+"
+	java_decl ""
+	php_decl ""
+	python_decl ""
+	idl_decl ""
+	mysql_decl ""
+	MysqlColumn
+      end
+
+      attribute 129538 "Category"
+	protected explicit_type "string"
+	cpp_decl "    ${comment}${static}${thread_local}${mutable}${volatile}${const}${type} ${name}${value};
+"
+	java_decl ""
+	php_decl ""
+	python_decl ""
+	idl_decl ""
+	mysql_decl ""
+	MysqlColumn
+      end
+
+      classrelation 128514 // <dependency>
+	relation 128514 -_->
+	  a public
+	    cpp default "#include in source"
+	    classrelation_ref 128514 // <dependency>
+	  b parent class_ref 135682 // Theme
+      end
+
+      classrelation 138754 // Annotation (Annotation)
+	relation 134402 ---> name "Annotation"
+	  stereotype "lbDMF:masterdetail_action"
+	  a role_name "Annotation" protected
+	    cpp default "    ${comment}${static}${thread_local}${mutable}${volatile}${const}${type} * ${name}${value};
+"
+	    classrelation_ref 138754 // Annotation (Annotation)
+	  b parent class_ref 128386 // Annotation
+	ncouples 1
+	key "lbDMF:masterdetail_action:sourcecolumn" value "Name"
+      end
+    end
+  end
+end

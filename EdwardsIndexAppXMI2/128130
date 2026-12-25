@@ -1,0 +1,38 @@
+format 224
+"DMFToUML" // DMFToUML
+  revision 1
+  modified_by 2 "Lothar"
+  // class settings
+  
+  classdiagramsettings member_max_width 0 end
+  
+  classcompositediagramsettings end
+  
+  usecasediagramsettings end
+  
+  sequencediagramsettings end
+  
+  collaborationdiagramsettings end
+  
+  objectdiagramsettings end
+  
+  objectcompositediagramsettings end
+  
+  componentdiagramsettings
+   end
+  
+  deploymentdiagramsettings
+   end
+  
+  statediagramsettings
+   end
+  
+  activitydiagramsettings
+   end
+  
+  package_ref 128258 // Edwards Index App
+
+  package_ref 128386 // EdwardsIndex App_Entities
+
+  package_ref 128514 // lbDMF
+end
