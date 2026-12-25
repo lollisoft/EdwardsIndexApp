@@ -1,6 +1,6 @@
 format 224
 "EdwardsIndex App_Entities" // DMFToUML::EdwardsIndex App_Entities
-  revision 1
+  revision 2
   modified_by 2 "Lothar"
   // class settings
   
@@ -135,6 +135,10 @@ ${inlines}
 	    cpp default "    ${comment}${static}${thread_local}${mutable}${volatile}${const}${type} * ${name}${value};
 "
 	    classrelation_ref 131202 // <association>
+	ncouples 3
+	key "lbDMF:relationship:sourcecolumn" value ""
+	key "lbDMF:relationship:table" value ""
+	key "lbDMF:relationship:order" value ""
       end
     end
 
@@ -223,6 +227,10 @@ ${inlines}
 	    cpp default "    ${comment}${static}${thread_local}${mutable}${volatile}${const}${type} * ${name}${value};
 "
 	    classrelation_ref 129922 // <association>
+	ncouples 3
+	key "lbDMF:relationship:sourcecolumn" value ""
+	key "lbDMF:relationship:table" value ""
+	key "lbDMF:relationship:order" value ""
       end
     end
 
@@ -287,6 +295,10 @@ ${inlines}
 	    cpp default "    ${comment}${static}${thread_local}${mutable}${volatile}${const}${type} * ${name}${value};
 "
 	    classrelation_ref 130178 // <association>
+	ncouples 3
+	key "lbDMF:relationship:sourcecolumn" value ""
+	key "lbDMF:relationship:table" value ""
+	key "lbDMF:relationship:order" value ""
       end
 
       classrelation 130306 // src_actionid (<association>)
@@ -300,6 +312,10 @@ ${inlines}
 	    cpp default "    ${comment}${static}${thread_local}${mutable}${volatile}${const}${type} * ${name}${value};
 "
 	    classrelation_ref 130434 // <association>
+	ncouples 3
+	key "lbDMF:relationship:sourcecolumn" value ""
+	key "lbDMF:relationship:table" value ""
+	key "lbDMF:relationship:order" value ""
       end
     end
 
@@ -400,6 +416,10 @@ ${inlines}
 	    cpp default "    ${comment}${static}${thread_local}${mutable}${volatile}${const}${type} * ${name}${value};
 "
 	    classrelation_ref 130690 // <association>
+	ncouples 3
+	key "lbDMF:relationship:sourcecolumn" value ""
+	key "lbDMF:relationship:table" value ""
+	key "lbDMF:relationship:order" value ""
       end
 
       classrelation 131330 // actionid (<association>)
@@ -413,6 +433,10 @@ ${inlines}
 	    cpp default "    ${comment}${static}${thread_local}${mutable}${volatile}${const}${type} * ${name}${value};
 "
 	    classrelation_ref 131458 // <association>
+	ncouples 3
+	key "lbDMF:relationship:sourcecolumn" value ""
+	key "lbDMF:relationship:table" value ""
+	key "lbDMF:relationship:order" value ""
       end
     end
 
@@ -570,6 +594,10 @@ ${inlines}
 
       classrelation 130946 // typ (<association>)
 	relation_ref 130306 // <association>
+	ncouples 3
+	key "lbDMF:relationship:sourcecolumn" value ""
+	key "lbDMF:relationship:table" value ""
+	key "lbDMF:relationship:order" value ""
       end
 
       classrelation 131202 // <association>
@@ -616,6 +644,10 @@ ${inlines}
 	    cpp default "    ${comment}${static}${thread_local}${mutable}${volatile}${const}${type} * ${name}${value};
 "
 	    classrelation_ref 131970 // <association>
+	ncouples 3
+	key "lbDMF:relationship:sourcecolumn" value ""
+	key "lbDMF:relationship:table" value ""
+	key "lbDMF:relationship:order" value ""
       end
     end
 
@@ -895,6 +927,10 @@ ${inlines}
 
       classrelation 132226 // anwendungid (<association>)
 	relation_ref 130946 // <association>
+	ncouples 3
+	key "lbDMF:relationship:sourcecolumn" value ""
+	key "lbDMF:relationship:table" value ""
+	key "lbDMF:relationship:order" value ""
       end
 
       classrelation 135170 // formularid (<association>)
@@ -908,6 +944,10 @@ ${inlines}
 	    cpp default "    ${comment}${static}${thread_local}${mutable}${volatile}${const}${type} * ${name}${value};
 "
 	    classrelation_ref 135298 // <association>
+	ncouples 3
+	key "lbDMF:relationship:sourcecolumn" value ""
+	key "lbDMF:relationship:table" value ""
+	key "lbDMF:relationship:order" value ""
       end
     end
 
@@ -963,6 +1003,10 @@ ${inlines}
 
       classrelation 132482 // anwendungid (<association>)
 	relation_ref 131074 // <association>
+	ncouples 3
+	key "lbDMF:relationship:sourcecolumn" value ""
+	key "lbDMF:relationship:table" value ""
+	key "lbDMF:relationship:order" value ""
       end
     end
 
@@ -1003,6 +1047,10 @@ ${inlines}
 	    cpp default "    ${comment}${static}${thread_local}${mutable}${volatile}${const}${type} * ${name}${value};
 "
 	    classrelation_ref 135554 // <association>
+	ncouples 3
+	key "lbDMF:relationship:sourcecolumn" value ""
+	key "lbDMF:relationship:table" value ""
+	key "lbDMF:relationship:order" value ""
       end
 
       classrelation 137986 // iduser (<association>)
@@ -1016,6 +1064,10 @@ ${inlines}
 	    cpp default "    ${comment}${static}${thread_local}${mutable}${volatile}${const}${type} * ${name}${value};
 "
 	    classrelation_ref 138114 // <association>
+	ncouples 3
+	key "lbDMF:relationship:sourcecolumn" value ""
+	key "lbDMF:relationship:table" value ""
+	key "lbDMF:relationship:order" value ""
       end
     end
 
@@ -1323,6 +1375,10 @@ ${inlines}
 
       classrelation 131714 // action (<association>)
 	relation_ref 130690 // <association>
+	ncouples 3
+	key "lbDMF:relationship:sourcecolumn" value ""
+	key "lbDMF:relationship:table" value ""
+	key "lbDMF:relationship:order" value ""
       end
 
       classrelation 135682 // formular (<association>)
@@ -1336,6 +1392,10 @@ ${inlines}
 	    cpp default "    ${comment}${static}${thread_local}${mutable}${volatile}${const}${type} * ${name}${value};
 "
 	    classrelation_ref 135810 // <association>
+	ncouples 3
+	key "lbDMF:relationship:sourcecolumn" value ""
+	key "lbDMF:relationship:table" value ""
+	key "lbDMF:relationship:order" value ""
       end
     end
 
@@ -1400,6 +1460,10 @@ ${inlines}
 	    cpp default "    ${comment}${static}${thread_local}${mutable}${volatile}${const}${type} * ${name}${value};
 "
 	    classrelation_ref 136066 // <association>
+	ncouples 3
+	key "lbDMF:relationship:sourcecolumn" value ""
+	key "lbDMF:relationship:table" value ""
+	key "lbDMF:relationship:order" value ""
       end
     end
 
@@ -1504,6 +1568,10 @@ ${inlines}
 
       classrelation 132994 // anwendungid (<association>)
 	relation_ref 131330 // <association>
+	ncouples 3
+	key "lbDMF:relationship:sourcecolumn" value ""
+	key "lbDMF:relationship:table" value ""
+	key "lbDMF:relationship:order" value ""
       end
 
       classrelation 135298 // <association>
@@ -1566,6 +1634,10 @@ ${inlines}
 	    cpp default "    ${comment}${static}${thread_local}${mutable}${volatile}${const}${type} * ${name}${value};
 "
 	    classrelation_ref 136834 // <association>
+	ncouples 3
+	key "lbDMF:relationship:sourcecolumn" value ""
+	key "lbDMF:relationship:table" value ""
+	key "lbDMF:relationship:order" value ""
       end
     end
 
@@ -1679,10 +1751,18 @@ ${inlines}
 	    cpp default "    ${comment}${static}${thread_local}${mutable}${volatile}${const}${type} * ${name}${value};
 "
 	    classrelation_ref 135042 // <association>
+	ncouples 3
+	key "lbDMF:relationship:sourcecolumn" value ""
+	key "lbDMF:relationship:table" value ""
+	key "lbDMF:relationship:order" value ""
       end
 
       classrelation 136322 // formularid (<association>)
 	relation_ref 132994 // <association>
+	ncouples 3
+	key "lbDMF:relationship:sourcecolumn" value ""
+	key "lbDMF:relationship:table" value ""
+	key "lbDMF:relationship:order" value ""
       end
 
       classrelation 136450 // <association>
@@ -2006,6 +2086,10 @@ ${inlines}
 
       classrelation 137090 // typ (<association>)
 	relation_ref 133378 // <association>
+	ncouples 3
+	key "lbDMF:relationship:sourcecolumn" value ""
+	key "lbDMF:relationship:table" value ""
+	key "lbDMF:relationship:order" value ""
       end
 
       classrelation 137218 // <association>
@@ -2036,6 +2120,10 @@ ${inlines}
 	    cpp default "    ${comment}${static}${thread_local}${mutable}${volatile}${const}${type} * ${name}${value};
 "
 	    classrelation_ref 137602 // <association>
+	ncouples 3
+	key "lbDMF:relationship:sourcecolumn" value ""
+	key "lbDMF:relationship:table" value ""
+	key "lbDMF:relationship:order" value ""
       end
     end
 
@@ -2100,6 +2188,10 @@ ${inlines}
 	    cpp default "    ${comment}${static}${thread_local}${mutable}${volatile}${const}${type} * ${name}${value};
 "
 	    classrelation_ref 137858 // <association>
+	ncouples 3
+	key "lbDMF:relationship:sourcecolumn" value ""
+	key "lbDMF:relationship:table" value ""
+	key "lbDMF:relationship:order" value ""
       end
     end
 
@@ -2155,6 +2247,10 @@ ${inlines}
 
       classrelation 137346 // elementid (<association>)
 	relation_ref 133506 // <association>
+	ncouples 3
+	key "lbDMF:relationship:sourcecolumn" value ""
+	key "lbDMF:relationship:table" value ""
+	key "lbDMF:relationship:order" value ""
       end
     end
 
@@ -2317,6 +2413,10 @@ ${inlines}
 
       classrelation 133250 // anwendungenid (<association>)
 	relation_ref 131458 // <association>
+	ncouples 3
+	key "lbDMF:relationship:sourcecolumn" value ""
+	key "lbDMF:relationship:table" value ""
+	key "lbDMF:relationship:order" value ""
       end
 
       classrelation 138242 // userid (<association>)
@@ -2330,6 +2430,10 @@ ${inlines}
 	    cpp default "    ${comment}${static}${thread_local}${mutable}${volatile}${const}${type} * ${name}${value};
 "
 	    classrelation_ref 138370 // <association>
+	ncouples 3
+	key "lbDMF:relationship:sourcecolumn" value ""
+	key "lbDMF:relationship:table" value ""
+	key "lbDMF:relationship:order" value ""
       end
     end
 
@@ -2410,6 +2514,10 @@ ${inlines}
 
       classrelation 133506 // lastapp (<association>)
 	relation_ref 131586 // <association>
+	ncouples 3
+	key "lbDMF:relationship:sourcecolumn" value ""
+	key "lbDMF:relationship:table" value ""
+	key "lbDMF:relationship:order" value ""
       end
 
       classrelation 138114 // <association>
@@ -2578,6 +2686,10 @@ ${inlines}
 
       classrelation 132738 // anwendungenid (<association>)
 	relation_ref 131202 // <association>
+	ncouples 3
+	key "lbDMF:relationship:sourcecolumn" value ""
+	key "lbDMF:relationship:table" value ""
+	key "lbDMF:relationship:order" value ""
       end
 
       classrelation 133890 // <association>
@@ -2767,6 +2879,10 @@ ${inlines}
 
       classrelation 134018 // dbtableid (<association>)
 	relation_ref 131842 // <association>
+	ncouples 3
+	key "lbDMF:relationship:sourcecolumn" value ""
+	key "lbDMF:relationship:table" value ""
+	key "lbDMF:relationship:order" value ""
       end
     end
 
@@ -2930,6 +3046,10 @@ ${inlines}
 
       classrelation 134274 // dbtableid (<association>)
 	relation_ref 131970 // <association>
+	ncouples 3
+	key "lbDMF:relationship:sourcecolumn" value ""
+	key "lbDMF:relationship:table" value ""
+	key "lbDMF:relationship:order" value ""
       end
     end
 
@@ -3033,6 +3153,10 @@ ${inlines}
 
       classrelation 134530 // dbtableid (<association>)
 	relation_ref 132098 // <association>
+	ncouples 3
+	key "lbDMF:relationship:sourcecolumn" value ""
+	key "lbDMF:relationship:table" value ""
+	key "lbDMF:relationship:order" value ""
       end
     end
 
@@ -3088,6 +3212,10 @@ ${inlines}
 
       classrelation 134786 // dbtableid (<association>)
 	relation_ref 132226 // <association>
+	ncouples 3
+	key "lbDMF:relationship:sourcecolumn" value ""
+	key "lbDMF:relationship:table" value ""
+	key "lbDMF:relationship:order" value ""
       end
     end
 
@@ -3143,6 +3271,10 @@ ${inlines}
 
       classrelation 133762 // dbcolumnid (<association>)
 	relation_ref 131714 // <association>
+	ncouples 3
+	key "lbDMF:relationship:sourcecolumn" value ""
+	key "lbDMF:relationship:table" value ""
+	key "lbDMF:relationship:order" value ""
       end
     end
 
@@ -3198,6 +3330,10 @@ ${inlines}
 
       classrelation 136578 // formularfieldid (<association>)
 	relation_ref 133122 // <association>
+	ncouples 3
+	key "lbDMF:relationship:sourcecolumn" value ""
+	key "lbDMF:relationship:table" value ""
+	key "lbDMF:relationship:order" value ""
       end
     end
 

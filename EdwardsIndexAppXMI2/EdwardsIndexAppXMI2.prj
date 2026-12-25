@@ -1,6 +1,6 @@
 format 224
 "EdwardsIndexAppXMI2"
-  revision 1
+  revision 2
   modified_by 2 "Lothar"
 
 
@@ -44,5 +44,19 @@ format 224
 
   mark_for_import
   
+  ncouples 13
+  key "gxmi path" value "Q:/Develop/Projects/EdwardsIndexApp/EdwardsIndexAppXMI2.xmi"
+  key "gxmi no model" value "no"
+  key "gxmi gen views" value "no"
+  key "gxmi encoding" value "windows-1252"
+  key "gxmi force codec" value "no"
+  key "gxmi umlversion" value "21"
+  key "gxmi pk prefix" value "no"
+  key "gxmi vis prefix" value "no"
+  key "gxmi primitive type" value "no"
+  key "gxmi gen extensions" value "no"
+  key "gxmi gen eclipse" value "no"
+  key "gxmi comment exporter" value "no"
+  key "gxmi linefeed" value "no"
   package_ref 128130 // DMFToUML
 end
