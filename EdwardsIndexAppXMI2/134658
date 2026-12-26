@@ -39,7 +39,7 @@ format 224
   key "StsBaseAddress" value "net.tcp://cloud.lollisoft.de:8000"
   key "ProductCode" value "73C62F30-3C53-46DF-B892-405DB349402F"
   key "LoggingImplementation" value "client"
-  classview 128130 "Class View"
+  classview 134530 "Class View"
     
     classdiagramsettings member_max_width 0 end
     
@@ -59,7 +59,7 @@ format 224
     
     activitydiagramsettings
      end
-    class 128130 "IndexMarker"
+    class 134530 "IndexMarker"
       visibility package stereotype "form"
       cpp_decl "${comment}${template}class ${name}${inherit} {
 ${members}};
@@ -75,7 +75,7 @@ ${inlines}
       ncouples 2
       key "lbDMF:toolbarimagefile" value ""
       key "lbDMF:xmlentityname" value ""
-      attribute 128130 "AlphanumericTag"
+      attribute 134530 "AlphanumericTag"
 	protected explicit_type "string"
 	cpp_decl "    ${comment}${static}${thread_local}${mutable}${volatile}${const}${type} ${name}${value};
 "
@@ -87,40 +87,52 @@ ${inlines}
 	MysqlColumn
       end
 
-      classrelation 128130 // <dependency>
-	relation 128130 -_->
-	  a public
-	    cpp default "#include in source"
-	    classrelation_ref 128130 // <dependency>
-	  b parent class_ref 135298 // IndexMarker
+      attribute 134658 "DateCreated"
+	protected explicit_type "datetime"
+	cpp_decl "    ${comment}${static}${thread_local}${mutable}${volatile}${const}${type} ${name}${value};
+"
+	java_decl ""
+	php_decl ""
+	python_decl ""
+	idl_decl ""
+	mysql_decl ""
+	MysqlColumn
       end
 
-      classrelation 138498 // Annotation (Annotation)
-	relation 134146 ---> name "Annotation"
+      classrelation 134530 // <dependency>
+	relation 134530 -_->
+	  a public
+	    cpp default "#include in source"
+	    classrelation_ref 134530 // <dependency>
+	  b parent class_ref 139650 // IndexMarker
+      end
+
+      classrelation 144898 // Annotation (Annotation)
+	relation 140546 ---> name "Annotation"
 	  stereotype "lbDMF:masterdetail_action"
 	  a role_name "Annotation" protected
 	    cpp default "    ${comment}${static}${thread_local}${mutable}${volatile}${const}${type} * ${name}${value};
 "
-	    classrelation_ref 138498 // Annotation (Annotation)
-	  b parent class_ref 128386 // Annotation
+	    classrelation_ref 144898 // Annotation (Annotation)
+	  b parent class_ref 134786 // Annotation
 	ncouples 1
 	key "lbDMF:masterdetail_action:sourcecolumn" value "AlphanumericTag"
       end
 
-      classrelation 138626 // BookCoordinate (BookCoordinate)
-	relation 134274 ---> name "BookCoordinate"
+      classrelation 145026 // BookCoordinate (BookCoordinate)
+	relation 140674 ---> name "BookCoordinate"
 	  stereotype "lbDMF:masterdetail_action"
 	  a role_name "BookCoordinate" protected
 	    cpp default "    ${comment}${static}${thread_local}${mutable}${volatile}${const}${type} * ${name}${value};
 "
-	    classrelation_ref 138626 // BookCoordinate (BookCoordinate)
-	  b parent class_ref 128258 // BookCoordinate
+	    classrelation_ref 145026 // BookCoordinate (BookCoordinate)
+	  b parent class_ref 134658 // BookCoordinate
 	ncouples 1
 	key "lbDMF:masterdetail_action:sourcecolumn" value "AlphanumericTag"
       end
     end
 
-    class 128258 "BookCoordinate"
+    class 134658 "BookCoordinate"
       visibility package stereotype "form"
       cpp_decl "${comment}${template}class ${name}${inherit} {
 ${members}};
@@ -136,7 +148,7 @@ ${inlines}
       ncouples 2
       key "lbDMF:toolbarimagefile" value ""
       key "lbDMF:xmlentityname" value ""
-      attribute 128258 "BookName"
+      attribute 134786 "BookName"
 	protected explicit_type "string"
 	cpp_decl "    ${comment}${static}${thread_local}${mutable}${volatile}${const}${type} ${name}${value};
 "
@@ -148,7 +160,7 @@ ${inlines}
 	MysqlColumn
       end
 
-      attribute 128386 "Page"
+      attribute 134914 "Page"
 	protected explicit_type "int"
 	cpp_decl "    ${comment}${static}${thread_local}${mutable}${volatile}${const}${type} ${name}${value};
 "
@@ -160,7 +172,7 @@ ${inlines}
 	MysqlColumn
       end
 
-      attribute 128514 "Subject"
+      attribute 135042 "Subject"
 	protected explicit_type "string"
 	cpp_decl "    ${comment}${static}${thread_local}${mutable}${volatile}${const}${type} ${name}${value};
 "
@@ -172,7 +184,7 @@ ${inlines}
 	MysqlColumn
       end
 
-      attribute 128642 "Chapter"
+      attribute 135170 "Chapter"
 	protected explicit_type "int"
 	cpp_decl "    ${comment}${static}${thread_local}${mutable}${volatile}${const}${type} ${name}${value};
 "
@@ -184,7 +196,7 @@ ${inlines}
 	MysqlColumn
       end
 
-      attribute 128770 "Verse"
+      attribute 135298 "Verse"
 	protected explicit_type "int"
 	cpp_decl "    ${comment}${static}${thread_local}${mutable}${volatile}${const}${type} ${name}${value};
 "
@@ -196,7 +208,7 @@ ${inlines}
 	MysqlColumn
       end
 
-      attribute 128898 "IndexMarker"
+      attribute 135426 "IndexMarker"
 	protected explicit_type "int"
 	cpp_decl "    ${comment}${static}${thread_local}${mutable}${volatile}${const}${type} ${name}${value};
 "
@@ -208,16 +220,16 @@ ${inlines}
 	MysqlColumn
       end
 
-      classrelation 128258 // <dependency>
-	relation 128258 -_->
+      classrelation 134658 // <dependency>
+	relation 134658 -_->
 	  a public
 	    cpp default "#include in source"
-	    classrelation_ref 128258 // <dependency>
-	  b parent class_ref 135426 // BookCoordinate
+	    classrelation_ref 134658 // <dependency>
+	  b parent class_ref 139778 // BookCoordinate
       end
     end
 
-    class 128386 "Annotation"
+    class 134786 "Annotation"
       visibility package stereotype "form"
       cpp_decl "${comment}${template}class ${name}${inherit} {
 ${members}};
@@ -233,7 +245,7 @@ ${inlines}
       ncouples 2
       key "lbDMF:toolbarimagefile" value ""
       key "lbDMF:xmlentityname" value ""
-      attribute 129026 "Text"
+      attribute 135554 "Text"
 	protected explicit_type "string"
 	cpp_decl "    ${comment}${static}${thread_local}${mutable}${volatile}${const}${type} ${name}${value};
 "
@@ -245,7 +257,19 @@ ${inlines}
 	MysqlColumn
       end
 
-      attribute 129154 "IndexMarker"
+      attribute 135682 "DateCreated"
+	protected explicit_type "datetime"
+	cpp_decl "    ${comment}${static}${thread_local}${mutable}${volatile}${const}${type} ${name}${value};
+"
+	java_decl ""
+	php_decl ""
+	python_decl ""
+	idl_decl ""
+	mysql_decl ""
+	MysqlColumn
+      end
+
+      attribute 135810 "IndexMarker"
 	protected explicit_type "int"
 	cpp_decl "    ${comment}${static}${thread_local}${mutable}${volatile}${const}${type} ${name}${value};
 "
@@ -257,7 +281,7 @@ ${inlines}
 	MysqlColumn
       end
 
-      attribute 129282 "Theme"
+      attribute 135938 "Theme"
 	protected explicit_type "int"
 	cpp_decl "    ${comment}${static}${thread_local}${mutable}${volatile}${const}${type} ${name}${value};
 "
@@ -269,16 +293,16 @@ ${inlines}
 	MysqlColumn
       end
 
-      classrelation 128386 // <dependency>
-	relation 128386 -_->
+      classrelation 134786 // <dependency>
+	relation 134786 -_->
 	  a public
 	    cpp default "#include in source"
-	    classrelation_ref 128386 // <dependency>
-	  b parent class_ref 135554 // Annotation
+	    classrelation_ref 134786 // <dependency>
+	  b parent class_ref 139906 // Annotation
       end
     end
 
-    class 128514 "Theme"
+    class 134914 "Theme"
       visibility package stereotype "form"
       cpp_decl "${comment}${template}class ${name}${inherit} {
 ${members}};
@@ -294,7 +318,7 @@ ${inlines}
       ncouples 2
       key "lbDMF:toolbarimagefile" value ""
       key "lbDMF:xmlentityname" value ""
-      attribute 129410 "Name"
+      attribute 136066 "Name"
 	protected explicit_type "string"
 	cpp_decl "    ${comment}${static}${thread_local}${mutable}${volatile}${const}${type} ${name}${value};
 "
@@ -306,7 +330,7 @@ ${inlines}
 	MysqlColumn
       end
 
-      attribute 129538 "Category"
+      attribute 136194 "Category"
 	protected explicit_type "string"
 	cpp_decl "    ${comment}${static}${thread_local}${mutable}${volatile}${const}${type} ${name}${value};
 "
@@ -318,22 +342,22 @@ ${inlines}
 	MysqlColumn
       end
 
-      classrelation 128514 // <dependency>
-	relation 128514 -_->
+      classrelation 134914 // <dependency>
+	relation 134914 -_->
 	  a public
 	    cpp default "#include in source"
-	    classrelation_ref 128514 // <dependency>
-	  b parent class_ref 135682 // Theme
+	    classrelation_ref 134914 // <dependency>
+	  b parent class_ref 140034 // Theme
       end
 
-      classrelation 138754 // Annotation (Annotation)
-	relation 134402 ---> name "Annotation"
+      classrelation 145154 // Annotation (Annotation)
+	relation 140802 ---> name "Annotation"
 	  stereotype "lbDMF:masterdetail_action"
 	  a role_name "Annotation" protected
 	    cpp default "    ${comment}${static}${thread_local}${mutable}${volatile}${const}${type} * ${name}${value};
 "
-	    classrelation_ref 138754 // Annotation (Annotation)
-	  b parent class_ref 128386 // Annotation
+	    classrelation_ref 145154 // Annotation (Annotation)
+	  b parent class_ref 134786 // Annotation
 	ncouples 1
 	key "lbDMF:masterdetail_action:sourcecolumn" value "Name"
       end

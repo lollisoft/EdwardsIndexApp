@@ -34,7 +34,7 @@ format 224
   ncouples 2
   key "xmiId" value "lbDMF_Profile"
   key "metamodelReference" value "http://schema.omg.org/spec/UML/2.1/uml.xml"
-  classview 128386 "Stereotype View"
+  classview 134786 "Stereotype View"
     
     classdiagramsettings member_max_width 0 end
     
@@ -54,7 +54,7 @@ format 224
     
     activitydiagramsettings
      end
-    class 135810 "masterdetail_action"
+    class 140162 "masterdetail_action"
       visibility package stereotype "stereotype"
       cpp_decl "${comment}${template}class ${name}${inherit} {
 ${members}};
@@ -76,7 +76,7 @@ ${inlines}
       key "stereotypeExtension" value "http://schema.omg.org/spec/UML/2.1/uml.xml#Element"
       key "stereotypeCheck" value ""
       comment "Defines that a relation is a master detail action. The action is as of ´master form opens a detail form´."
-      attribute 161282 "sourcecolumn"
+      attribute 157570 "sourcecolumn"
 	private explicit_type "string"
 	cpp_decl "    ${comment}${static}${thread_local}${mutable}${volatile}${const}${type} ${name}${value};
 "
@@ -88,17 +88,17 @@ ${inlines}
 	MysqlColumn
       end
 
-      classrelation 128642 // <unidirectional association>
-	relation 128642 --->
+      classrelation 135042 // <unidirectional association>
+	relation 135042 --->
 	  a role_name "" private
 	    cpp default "    ${comment}${static}${thread_local}${mutable}${volatile}${const}${type} * ${name}${value};
 "
-	    classrelation_ref 128642 // <unidirectional association>
-	  b parent class_ref 135938 // Element
+	    classrelation_ref 135042 // <unidirectional association>
+	  b parent class_ref 140290 // Element
       end
     end
 
-    class 136066 "fk"
+    class 140418 "fk"
       visibility package stereotype "stereotype"
       cpp_decl "${comment}${template}class ${name}${inherit} {
 ${members}};
@@ -120,17 +120,17 @@ ${inlines}
       key "stereotypeExtension" value "http://schema.omg.org/spec/UML/2.1/uml.xml#Element"
       key "stereotypeCheck" value ""
       comment "Defines that an attribute is a foreign key."
-      classrelation 128770 // <unidirectional association>
-	relation 128770 --->
+      classrelation 135170 // <unidirectional association>
+	relation 135170 --->
 	  a role_name "" private
 	    cpp default "    ${comment}${static}${thread_local}${mutable}${volatile}${const}${type} * ${name}${value};
 "
-	    classrelation_ref 128770 // <unidirectional association>
-	  b parent class_ref 135938 // Element
+	    classrelation_ref 135170 // <unidirectional association>
+	  b parent class_ref 140290 // Element
       end
     end
 
-    class 136194 "pk"
+    class 140546 "pk"
       visibility package stereotype "stereotype"
       cpp_decl "${comment}${template}class ${name}${inherit} {
 ${members}};
@@ -152,17 +152,17 @@ ${inlines}
       key "stereotypeExtension" value "http://schema.omg.org/spec/UML/2.1/uml.xml#Element"
       key "stereotypeCheck" value ""
       comment "Defines that an attribute is a primary key."
-      classrelation 128898 // <unidirectional association>
-	relation 128898 --->
+      classrelation 135298 // <unidirectional association>
+	relation 135298 --->
 	  a role_name "" private
 	    cpp default "    ${comment}${static}${thread_local}${mutable}${volatile}${const}${type} * ${name}${value};
 "
-	    classrelation_ref 128898 // <unidirectional association>
-	  b parent class_ref 135938 // Element
+	    classrelation_ref 135298 // <unidirectional association>
+	  b parent class_ref 140290 // Element
       end
     end
 
-    class 136322 "detailmaster_action"
+    class 140674 "detailmaster_action"
       visibility package stereotype "stereotype"
       cpp_decl "${comment}${template}class ${name}${inherit} {
 ${members}};
@@ -184,7 +184,7 @@ ${inlines}
       key "stereotypeExtension" value "http://schema.omg.org/spec/UML/2.1/uml.xml#Element"
       key "stereotypeCheck" value ""
       comment "Defines that a relation is a detail master action. The action is as of ´detail form opens a master form´."
-      attribute 161410 "sourcecolumn"
+      attribute 157698 "sourcecolumn"
 	private explicit_type "string"
 	cpp_decl "    ${comment}${static}${thread_local}${mutable}${volatile}${const}${type} ${name}${value};
 "
@@ -196,17 +196,17 @@ ${inlines}
 	MysqlColumn
       end
 
-      classrelation 129026 // <unidirectional association>
-	relation 129026 --->
+      classrelation 135426 // <unidirectional association>
+	relation 135426 --->
 	  a role_name "" private
 	    cpp default "    ${comment}${static}${thread_local}${mutable}${volatile}${const}${type} * ${name}${value};
 "
-	    classrelation_ref 129026 // <unidirectional association>
-	  b parent class_ref 135938 // Element
+	    classrelation_ref 135426 // <unidirectional association>
+	  b parent class_ref 140290 // Element
       end
     end
 
-    class 136450 "dropdown"
+    class 140802 "dropdown"
       visibility package stereotype "stereotype"
       cpp_decl "${comment}${template}class ${name}${inherit} {
 ${members}};
@@ -228,7 +228,7 @@ ${inlines}
       key "stereotypeExtension" value "http://schema.omg.org/spec/UML/2.1/uml.xml#Element"
       key "stereotypeCheck" value ""
       comment "Defines a formular field to be a dropdown field whose display values are taken from the given table. The display value is given in column."
-      attribute 161538 "column"
+      attribute 157826 "column"
 	private explicit_type "string"
 	cpp_decl "    ${comment}${static}${thread_local}${mutable}${volatile}${const}${type} ${name}${value};
 "
@@ -240,7 +240,7 @@ ${inlines}
 	MysqlColumn
       end
 
-      attribute 161666 "table"
+      attribute 157954 "table"
 	private explicit_type "string"
 	cpp_decl "    ${comment}${static}${thread_local}${mutable}${volatile}${const}${type} ${name}${value};
 "
@@ -252,17 +252,17 @@ ${inlines}
 	MysqlColumn
       end
 
-      classrelation 129154 // <unidirectional association>
-	relation 129154 --->
+      classrelation 135554 // <unidirectional association>
+	relation 135554 --->
 	  a role_name "" private
 	    cpp default "    ${comment}${static}${thread_local}${mutable}${volatile}${const}${type} * ${name}${value};
 "
-	    classrelation_ref 129154 // <unidirectional association>
-	  b parent class_ref 135938 // Element
+	    classrelation_ref 135554 // <unidirectional association>
+	  b parent class_ref 140290 // Element
       end
     end
 
-    class 136578 "relationship"
+    class 140930 "relationship"
       visibility package stereotype "stereotype"
       cpp_decl "${comment}${template}class ${name}${inherit} {
 ${members}};
@@ -284,7 +284,7 @@ ${inlines}
       key "stereotypeExtension" value "http://schema.omg.org/spec/UML/2.1/uml.xml#Element"
       key "stereotypeCheck" value ""
       comment "This stereotype is to specify an association to be a relation."
-      attribute 161794 "sourcecolumn"
+      attribute 158082 "sourcecolumn"
 	private explicit_type "string"
 	cpp_decl "    ${comment}${static}${thread_local}${mutable}${volatile}${const}${type} ${name}${value};
 "
@@ -296,7 +296,7 @@ ${inlines}
 	MysqlColumn
       end
 
-      attribute 161922 "table"
+      attribute 158210 "table"
 	private explicit_type "string"
 	cpp_decl "    ${comment}${static}${thread_local}${mutable}${volatile}${const}${type} ${name}${value};
 "
@@ -308,7 +308,7 @@ ${inlines}
 	MysqlColumn
       end
 
-      attribute 162050 "order"
+      attribute 158338 "order"
 	private explicit_type "int"
 	cpp_decl "    ${comment}${static}${thread_local}${mutable}${volatile}${const}${type} ${name}${value};
 "
@@ -320,17 +320,17 @@ ${inlines}
 	MysqlColumn
       end
 
-      classrelation 129282 // <unidirectional association>
-	relation 129282 --->
+      classrelation 135682 // <unidirectional association>
+	relation 135682 --->
 	  a role_name "" private
 	    cpp default "    ${comment}${static}${thread_local}${mutable}${volatile}${const}${type} * ${name}${value};
 "
-	    classrelation_ref 129282 // <unidirectional association>
-	  b parent class_ref 135938 // Element
+	    classrelation_ref 135682 // <unidirectional association>
+	  b parent class_ref 140290 // Element
       end
     end
 
-    class 136706 "codegeneration"
+    class 141058 "codegeneration"
       visibility package stereotype "stereotype"
       cpp_decl "${comment}${template}class ${name}${inherit} {
 ${members}};
@@ -352,17 +352,17 @@ ${inlines}
       key "stereotypeExtension" value "http://schema.omg.org/spec/UML/2.1/uml.xml#Element"
       key "stereotypeCheck" value ""
       comment "This stereotype is to specify a codegeneration action where a user can choose the XSLT template."
-      classrelation 129410 // <unidirectional association>
-	relation 129410 --->
+      classrelation 135810 // <unidirectional association>
+	relation 135810 --->
 	  a role_name "" private
 	    cpp default "    ${comment}${static}${thread_local}${mutable}${volatile}${const}${type} * ${name}${value};
 "
-	    classrelation_ref 129410 // <unidirectional association>
-	  b parent class_ref 135938 // Element
+	    classrelation_ref 135810 // <unidirectional association>
+	  b parent class_ref 140290 // Element
       end
     end
 
-    class 136834 "toolbarimagefile"
+    class 141186 "toolbarimagefile"
       visibility package stereotype "stereotype"
       cpp_decl "${comment}${template}class ${name}${inherit} {
 ${members}};
@@ -384,17 +384,17 @@ ${inlines}
       key "stereotypeExtension" value "http://schema.omg.org/spec/UML/2.1/uml.xml#Element"
       key "stereotypeCheck" value ""
       comment "This stereotype is to specify an attribute to be a special image selector control"
-      classrelation 129538 // <unidirectional association>
-	relation 129538 --->
+      classrelation 135938 // <unidirectional association>
+	relation 135938 --->
 	  a role_name "" private
 	    cpp default "    ${comment}${static}${thread_local}${mutable}${volatile}${const}${type} * ${name}${value};
 "
-	    classrelation_ref 129538 // <unidirectional association>
-	  b parent class_ref 135938 // Element
+	    classrelation_ref 135938 // <unidirectional association>
+	  b parent class_ref 140290 // Element
       end
     end
 
-    class 136962 "test_application_via_lua"
+    class 141314 "test_application_via_lua"
       visibility package stereotype "stereotype"
       cpp_decl "${comment}${template}class ${name}${inherit} {
 ${members}};
@@ -416,18 +416,18 @@ ${inlines}
       key "stereotypeExtension" value "http://schema.omg.org/spec/UML/2.1/uml.xml#Element"
       key "stereotypeCheck" value ""
       comment "This stereotype is to specify an operation to execute the application generated as wxLua script"
-      classrelation 129666 // <unidirectional association>
-	relation 129666 --->
+      classrelation 136066 // <unidirectional association>
+	relation 136066 --->
 	  a role_name "" private
 	    cpp default "    ${comment}${static}${thread_local}${mutable}${volatile}${const}${type} * ${name}${value};
 "
-	    classrelation_ref 129666 // <unidirectional association>
-	  b parent class_ref 135938 // Element
+	    classrelation_ref 136066 // <unidirectional association>
+	  b parent class_ref 140290 // Element
       end
     end
   end
 
-  classview 128514 "meta classes"
+  classview 134914 "meta classes"
     
     classdiagramsettings member_max_width 0 end
     
@@ -447,7 +447,7 @@ ${inlines}
     
     activitydiagramsettings
      end
-    class 135938 "Element"
+    class 140290 "Element"
       visibility package stereotype "metaclass"
       cpp_decl "${comment}${template}class ${name}${inherit} {
 ${members}};
