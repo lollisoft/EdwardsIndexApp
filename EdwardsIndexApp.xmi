@@ -8,9 +8,9 @@
 	<XMI.metamodel XMI.name="UML" XMI.version="1.4"/>
 </XMI.header>
 <XMI.content>
-	<UML:Model name="EdwardsIndexApp" xmi.id="BOUML_0x102d9b8">
+	<UML:Model name="EdwardsIndexApp" xmi.id="BOUML_0x101c590">
 		<UML:Namespace.ownedElement>
-			<UML:Package xmi.id="BOUML_0x2819a10" name ="Edwards Index App">
+			<UML:Package xmi.id="BOUML_0x27ecfa0" name ="Edwards Index App">
 				<UML:ModelElement.taggedValue>
 					<UML:TaggedValue tag="ProductVersion" value="1.0.0.0"/>
 				</UML:ModelElement.taggedValue>
@@ -36,25 +36,25 @@
 					<UML:TaggedValue tag="LoggingImplementation" value="client"/>
 				</UML:ModelElement.taggedValue>
 				<UML:Namespace.ownedElement>
-					<UML:Class name="IndexMarker" xmi.id="BOUML_0x27f3220" visibility="public" isAbstract="false" isActive="false" >
+					<UML:Class name="IndexMarker" xmi.id="BOUML_0x27e88a0" visibility="public" isAbstract="false" isActive="false" >
 						<UML:Classifier.feature>
-							<UML:Attribute name="AlphanumericTag" xmi.id="BOUML_0x27e83f8" visibility="private" ownerScope="instance">
+							<UML:Attribute name="AlphanumericTag" xmi.id="BOUML_0x27d6c48" visibility="private" ownerScope="instance">
 								<UML:StructuralFeature.type>
 									<UML:DataType xmi.idref="BOUML_datatype_0"/>
 								</UML:StructuralFeature.type>
 							</UML:Attribute>
-							<UML:Attribute name="DateCreated" xmi.id="BOUML_0x27e87f8" visibility="private" ownerScope="instance">
+							<UML:Attribute name="DateCreated" xmi.id="BOUML_0x27d6ec8" visibility="private" ownerScope="instance">
 								<UML:StructuralFeature.type>
 									<UML:DataType xmi.idref="BOUML_datatype_1"/>
 								</UML:StructuralFeature.type>
 							</UML:Attribute>
 						</UML:Classifier.feature>
 					</UML:Class>
-					<UML:Association name="(AlphanumericTag)" xmi.id="BOUML_0x102eee0">
+					<UML:Association name="(AlphanumericTag)" xmi.id="BOUML_0x280bb80">
 						<UML:Association.connection>
-							<UML:AssociationEnd visibility="private" ownerScope="instance" name="" aggregation="none" isOrdered="false" isNavigable="true" type="BOUML_0x27f35e0">
+							<UML:AssociationEnd visibility="private" ownerScope="instance" name="" aggregation="none" isOrdered="false" isNavigable="true" type="BOUML_0x27e8d50">
 								<UML:AssociationEnd.participant>
-									<UML:Class xmi.idref="BOUML_0x27f35e0"/>
+									<UML:Class xmi.idref="BOUML_0x27e8d50"/>
 								</UML:AssociationEnd.participant>
 								<UML:ModelElement.stereotype>
 									<UML:Stereotype name="masterdetail_action"/>
@@ -63,9 +63,9 @@
 									<UML:TaggedValue tag="stereotype" value="masterdetail_action"/>
 								</UML:ModelElement.taggedValue>
 							</UML:AssociationEnd>
-							<UML:AssociationEnd visibility="private" ownerScope="instance" name="" aggregation="aggregate" isOrdered="false" isNavigable="true" type="BOUML_0x27f3220">
+							<UML:AssociationEnd visibility="private" ownerScope="instance" name="" aggregation="aggregate" isOrdered="false" isNavigable="true" type="BOUML_0x27e88a0">
 								<UML:AssociationEnd.participant>
-									<UML:Class xmi.idref="BOUML_0x27f3220"/>
+									<UML:Class xmi.idref="BOUML_0x27e88a0"/>
 								</UML:AssociationEnd.participant>
 								<UML:ModelElement.stereotype>
 									<UML:Stereotype name="masterdetail_action"/>
@@ -76,11 +76,11 @@
 							</UML:AssociationEnd>
 						</UML:Association.connection>
 					</UML:Association>
-					<UML:Association name="(AlphanumericTag)" xmi.id="BOUML_0x281abe8">
+					<UML:Association name="(AlphanumericTag)" xmi.id="BOUML_0x2812e30">
 						<UML:Association.connection>
-							<UML:AssociationEnd visibility="private" ownerScope="instance" name="" aggregation="none" isOrdered="false" isNavigable="true" type="BOUML_0x27f36d0">
+							<UML:AssociationEnd visibility="private" ownerScope="instance" name="" aggregation="none" isOrdered="false" isNavigable="true" type="BOUML_0x27e8eb8">
 								<UML:AssociationEnd.participant>
-									<UML:Class xmi.idref="BOUML_0x27f36d0"/>
+									<UML:Class xmi.idref="BOUML_0x27e8eb8"/>
 								</UML:AssociationEnd.participant>
 								<UML:ModelElement.stereotype>
 									<UML:Stereotype name="masterdetail_action"/>
@@ -89,9 +89,9 @@
 									<UML:TaggedValue tag="stereotype" value="masterdetail_action"/>
 								</UML:ModelElement.taggedValue>
 							</UML:AssociationEnd>
-							<UML:AssociationEnd visibility="private" ownerScope="instance" name="" aggregation="aggregate" isOrdered="false" isNavigable="true" type="BOUML_0x27f3220">
+							<UML:AssociationEnd visibility="private" ownerScope="instance" name="" aggregation="aggregate" isOrdered="false" isNavigable="true" type="BOUML_0x27e88a0">
 								<UML:AssociationEnd.participant>
-									<UML:Class xmi.idref="BOUML_0x27f3220"/>
+									<UML:Class xmi.idref="BOUML_0x27e88a0"/>
 								</UML:AssociationEnd.participant>
 								<UML:ModelElement.stereotype>
 									<UML:Stereotype name="masterdetail_action"/>
@@ -102,68 +102,68 @@
 							</UML:AssociationEnd>
 						</UML:Association.connection>
 					</UML:Association>
-					<UML:Class name="BookCoordinate" xmi.id="BOUML_0x27f35e0" visibility="public" isAbstract="false" isActive="false" >
+					<UML:Class name="BookCoordinate" xmi.id="BOUML_0x27e8d50" visibility="public" isAbstract="false" isActive="false" >
 						<UML:Classifier.feature>
-							<UML:Attribute name="BookName" xmi.id="BOUML_0x27e8278" visibility="private" ownerScope="instance">
+							<UML:Attribute name="BookName" xmi.id="BOUML_0x27d76c8" visibility="private" ownerScope="instance">
 								<UML:StructuralFeature.type>
 									<UML:DataType xmi.idref="BOUML_datatype_0"/>
 								</UML:StructuralFeature.type>
 							</UML:Attribute>
-							<UML:Attribute name="Page" xmi.id="BOUML_0x27e84f8" visibility="private" ownerScope="instance">
+							<UML:Attribute name="Page" xmi.id="BOUML_0x27d73c8" visibility="private" ownerScope="instance">
 								<UML:StructuralFeature.type>
 									<UML:DataType xmi.idref="BOUML_datatype_2"/>
 								</UML:StructuralFeature.type>
 							</UML:Attribute>
-							<UML:Attribute name="Subject" xmi.id="BOUML_0x27e8b78" visibility="private" ownerScope="instance">
+							<UML:Attribute name="Subject" xmi.id="BOUML_0x27d6dc8" visibility="private" ownerScope="instance">
 								<UML:StructuralFeature.type>
 									<UML:DataType xmi.idref="BOUML_datatype_0"/>
 								</UML:StructuralFeature.type>
 							</UML:Attribute>
-							<UML:Attribute name="Chapter" xmi.id="BOUML_0x27e89f8" visibility="private" ownerScope="instance">
+							<UML:Attribute name="Chapter" xmi.id="BOUML_0x27d7148" visibility="private" ownerScope="instance">
 								<UML:StructuralFeature.type>
 									<UML:DataType xmi.idref="BOUML_datatype_2"/>
 								</UML:StructuralFeature.type>
 							</UML:Attribute>
-							<UML:Attribute name="Verse" xmi.id="BOUML_0x27e8578" visibility="private" ownerScope="instance">
+							<UML:Attribute name="Verse" xmi.id="BOUML_0x27d77c8" visibility="private" ownerScope="instance">
 								<UML:StructuralFeature.type>
 									<UML:DataType xmi.idref="BOUML_datatype_2"/>
 								</UML:StructuralFeature.type>
 							</UML:Attribute>
 						</UML:Classifier.feature>
 					</UML:Class>
-					<UML:Class name="Annotation" xmi.id="BOUML_0x27f36d0" visibility="public" isAbstract="false" isActive="false" >
+					<UML:Class name="Annotation" xmi.id="BOUML_0x27e8eb8" visibility="public" isAbstract="false" isActive="false" >
 						<UML:Classifier.feature>
-							<UML:Attribute name="Text" xmi.id="BOUML_0x27e7df8" visibility="private" ownerScope="instance">
+							<UML:Attribute name="Text" xmi.id="BOUML_0x27d72c8" visibility="private" ownerScope="instance">
 								<UML:StructuralFeature.type>
 									<UML:DataType xmi.idref="BOUML_datatype_0"/>
 								</UML:StructuralFeature.type>
 							</UML:Attribute>
-							<UML:Attribute name="DateCreated" xmi.id="BOUML_0x27e8a78" visibility="private" ownerScope="instance">
+							<UML:Attribute name="DateCreated" xmi.id="BOUML_0x27d6d48" visibility="private" ownerScope="instance">
 								<UML:StructuralFeature.type>
 									<UML:DataType xmi.idref="BOUML_datatype_1"/>
 								</UML:StructuralFeature.type>
 							</UML:Attribute>
 						</UML:Classifier.feature>
 					</UML:Class>
-					<UML:Class name="Theme" xmi.id="BOUML_0x27f3568" visibility="public" isAbstract="false" isActive="false" >
+					<UML:Class name="Theme" xmi.id="BOUML_0x27e8be8" visibility="public" isAbstract="false" isActive="false" >
 						<UML:Classifier.feature>
-							<UML:Attribute name="Name" xmi.id="BOUML_0x27e8af8" visibility="private" ownerScope="instance">
+							<UML:Attribute name="Name" xmi.id="BOUML_0x27d7448" visibility="private" ownerScope="instance">
 								<UML:StructuralFeature.type>
 									<UML:DataType xmi.idref="BOUML_datatype_0"/>
 								</UML:StructuralFeature.type>
 							</UML:Attribute>
-							<UML:Attribute name="Category" xmi.id="BOUML_0x27e7c78" visibility="private" ownerScope="instance">
+							<UML:Attribute name="Category" xmi.id="BOUML_0x27d7348" visibility="private" ownerScope="instance">
 								<UML:StructuralFeature.type>
 									<UML:DataType xmi.idref="BOUML_datatype_0"/>
 								</UML:StructuralFeature.type>
 							</UML:Attribute>
 						</UML:Classifier.feature>
 					</UML:Class>
-					<UML:Association name="(Name)" xmi.id="BOUML_0x27d2460">
+					<UML:Association name="(Name)" xmi.id="BOUML_0x101c718">
 						<UML:Association.connection>
-							<UML:AssociationEnd visibility="private" ownerScope="instance" name="" aggregation="none" isOrdered="false" isNavigable="true" type="BOUML_0x27f36d0">
+							<UML:AssociationEnd visibility="private" ownerScope="instance" name="" aggregation="none" isOrdered="false" isNavigable="true" type="BOUML_0x27e8eb8">
 								<UML:AssociationEnd.participant>
-									<UML:Class xmi.idref="BOUML_0x27f36d0"/>
+									<UML:Class xmi.idref="BOUML_0x27e8eb8"/>
 								</UML:AssociationEnd.participant>
 								<UML:ModelElement.stereotype>
 									<UML:Stereotype name="masterdetail_action"/>
@@ -172,9 +172,9 @@
 									<UML:TaggedValue tag="stereotype" value="masterdetail_action"/>
 								</UML:ModelElement.taggedValue>
 							</UML:AssociationEnd>
-							<UML:AssociationEnd visibility="private" ownerScope="instance" name="" aggregation="aggregate" isOrdered="false" isNavigable="true" type="BOUML_0x27f3568">
+							<UML:AssociationEnd visibility="private" ownerScope="instance" name="" aggregation="aggregate" isOrdered="false" isNavigable="true" type="BOUML_0x27e8be8">
 								<UML:AssociationEnd.participant>
-									<UML:Class xmi.idref="BOUML_0x27f3568"/>
+									<UML:Class xmi.idref="BOUML_0x27e8be8"/>
 								</UML:AssociationEnd.participant>
 								<UML:ModelElement.stereotype>
 									<UML:Stereotype name="masterdetail_action"/>
